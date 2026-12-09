@@ -1,0 +1,33 @@
+/* Key Info Table */
+.pgt-dl-card {
+  border-radius: var(--radius-lg);
+  background: #f8fafc;
+  border: 1px solid var(--border-color);
+  overflow: hidden;
+}
+
+.pgt-dl-header {
+  background: var(--brand-royal);
+  color: #ffffff;
+  padding: 1rem 1.5rem;
+}
+
+.pgt-dl-row {
+  padding: 0.875rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+}
+
+@media (min-width: 640px) {
+  .pgt-dl-row {
+    grid-template-columns: 1fr 2fr;
+    gap: 1rem;
+  }
+}
+
+.pgt-dl-row:last-child {
+  border-bottom: none;
+}

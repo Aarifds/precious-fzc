@@ -1,0 +1,211 @@
+/* Sticky Header */
+.pgt-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.pgt-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 5rem;
+}
+
+.pgt-logo-btn {
+  display: flex;
+  align-items: center;
+  padding: 0.25rem 0;
+}
+
+/* Desktop Nav */
+.pgt-nav-desktop {
+  display: none;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+@media (min-width: 1024px) {
+  .pgt-nav-desktop {
+    display: flex;
+  }
+}
+
+.pgt-nav-link {
+  padding: 0.5rem 0.875rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #334155;
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.pgt-nav-link:hover {
+  color: var(--brand-royal);
+  background-color: rgba(41, 59, 145, 0.06);
+}
+
+.pgt-nav-link.active {
+  color: var(--brand-royal);
+  background-color: rgba(41, 59, 145, 0.1);
+  font-weight: 600;
+}
+
+/* Operations Dropdown */
+.pgt-dropdown {
+  position: relative;
+}
+
+.pgt-dropdown-menu {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 0.25rem);
+  width: 16.5rem;
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 0.5rem 0;
+  z-index: 50;
+  /* Hidden until the menu is hovered, focused or pinned open by a click */
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 0.16s ease,
+    transform 0.16s ease,
+    visibility 0.16s;
+}
+
+.pgt-dropdown:hover > .pgt-dropdown-menu,
+.pgt-dropdown:focus-within > .pgt-dropdown-menu,
+.pgt-dropdown.is-open > .pgt-dropdown-menu {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* After a link is chosen or Escape is pressed, stay closed until the pointer leaves */
+.pgt-dropdown.is-dismissed > .pgt-dropdown-menu {
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+/* Covers the gap under the button so the menu stays open while the mouse moves down to it */
+.pgt-dropdown-menu::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -0.5rem;
+  height: 0.5rem;
+}
+
+.pgt-dropdown-label {
+  padding: 0.375rem 0.875rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand-slate-gray);
+}
+
+.pgt-dropdown-item {
+  width: 100%;
+  text-align: left;
+  padding: 0.625rem 0.875rem;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.15s ease;
+}
+
+.pgt-dropdown-item:hover {
+  background-color: rgba(41, 59, 145, 0.05);
+}
+
+.pgt-dropdown-item-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--brand-royal);
+}
+
+.pgt-dropdown-item-sub {
+  font-size: 0.75rem;
+  color: var(--text-light);
+}
+
+/* Header Actions */
+.pgt-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.pgt-header-cta {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .pgt-header-cta {
+    display: inline-flex;
+  }
+}
+
+.pgt-mobile-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem;
+  border-radius: var(--radius-sm);
+  color: var(--brand-royal);
+  border: 1px solid var(--border-color);
+}
+
+@media (min-width: 1024px) {
+  .pgt-mobile-toggle {
+    display: none;
+  }
+}
+
+/* Mobile Drawer */
+.pgt-mobile-menu {
+  background: var(--bg-white);
+  border-top: 1px solid var(--border-color);
+  padding: 1rem 1rem 1.5rem;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.pgt-mobile-link {
+  text-align: left;
+  padding: 0.625rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--brand-royal);
+}
+
+.pgt-mobile-link:hover {
+  background-color: #f1f5f9;
+}
+
+.pgt-mobile-group-label {
+  padding: 0.5rem 0.75rem 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand-slate-gray);
+}

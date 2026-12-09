@@ -1,0 +1,13 @@
+/* Notice Banner */
+.pgt-notice-banner {
+  border-radius: var(--radius-md);
+  background-color: rgba(22, 112, 171, 0.08);
+  border: 1px solid rgba(22, 112, 171, 0.3);
+  padding: 1.125rem 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+  font-size: 0.875rem;
+  color: var(--text-main);
+  margin-bottom: 2rem;
+}
