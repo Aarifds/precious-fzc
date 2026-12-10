@@ -1,3 +1,5 @@
+"use client";
+
 import { Check } from "lucide-react";
 import PageLink from "@/components/common/PageLink/PageLink.jsx";
 import { CATEGORIES } from "@/data/categories.js";

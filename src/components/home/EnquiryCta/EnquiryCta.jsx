@@ -1,3 +1,5 @@
+"use client";
+
 import PageLink from "@/components/common/PageLink/PageLink.jsx";
 
 export default function EnquiryCta() {

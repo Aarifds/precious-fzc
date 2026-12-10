@@ -1,3 +1,5 @@
+"use client";
+
 import HeroSection from "@/components/home/HeroSection/HeroSection.jsx";
 import CompanyIntro from "@/components/home/CompanyIntro/CompanyIntro.jsx";
 import CategoriesPreview from "@/components/home/CategoriesPreview/CategoriesPreview.jsx";

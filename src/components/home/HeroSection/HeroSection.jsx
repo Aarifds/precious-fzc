@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from "framer-motion";
 import PageLink from "@/components/common/PageLink/PageLink.jsx";
 import { SITE_IMAGES } from "@/data/images.js";
