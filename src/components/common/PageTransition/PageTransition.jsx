@@ -1,9 +1,11 @@
-import { useLocation } from "@tanstack/react-router";
+"use client";
+
+import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 
 // Fades each page in when the visitor moves to another URL.
 export default function PageTransition({ children }) {
-  const pathname = useLocation({ select: (location) => location.pathname });
+  const pathname = usePathname();
 
   return (
     <AnimatePresence initial={false}>

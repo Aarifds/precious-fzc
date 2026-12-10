@@ -1,3 +1,5 @@
+"use client";
+
 export default function WhyChooseUs() {
   return (
     <section className="pgt-section bg-white">

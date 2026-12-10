@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap");
+
+/* Global styles */
+@import "../styles/variables.css";
+@import "../styles/base.css";
+@import "../styles/buttons.css";
+@import "../styles/hero.css";
+@import "../styles/sections.css";
+@import "../styles/grids.css";
+@import "../styles/cards.css";
+@import "../styles/notice.css";
+@import "../styles/forms.css";
+
+/* Component styles */
+@import "../components/common/CompanyLogo/CompanyLogo.css";
+@import "../components/layout/Header/Header.css";
+@import "../components/layout/Footer/Footer.css";
+@import "../components/home/MarketsTeaser/MarketsTeaser.css";
+@import "../components/pages/OfferingDetailPage/OfferingDetailPage.css";

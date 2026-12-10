@@ -1,29 +1,30 @@
-# Welcome to your Lovable project
+# Precious General Trading FZC — Next.js
 
-This project was built with [Lovable](https://lovable.dev).
+Converted from the supplied Vite + React + TanStack Router project to a standard Next.js App Router structure. The existing page components, visual styles, data, logo and interactions have been retained where possible.
 
-## Build with Lovable
+## Requirements
+- Node.js 20.9+
+- npm
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+## Run locally
+```bash
+npm install
 npm run dev
 ```
+Open http://localhost:3000.
 
-## Built with
+## Production
+```bash
+npm run build
+npm start
+```
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Structure
+- `src/app`: Next.js routes and layout
+- `src/components`: reusable UI, layout and page components
+- `src/data`: categories, industries, images and SEO content
+- `src/context`: cookie consent state
+- `src/lib`: navigation helpers
+- `public`: static images and icons
+
+The contact and quote forms currently retain the original front-end interaction. Connect a backend or email service before using them to receive live submissions.
