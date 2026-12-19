@@ -1,5 +1,7 @@
-/* Reset, typography and page container */
-* {
+/* Reset, typography and page container — Strict 4-Color Palette */
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -14,7 +16,7 @@ html {
     "Segoe UI",
     Roboto,
     sans-serif;
-  color: var(--text-main);
+  color: var(--brand-royal);
   background-color: var(--bg-page);
   line-height: 1.6;
 }
@@ -23,6 +25,8 @@ body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
+  background-color: var(--bg-page);
+  color: var(--brand-royal);
 }
 
 h1,
@@ -35,11 +39,13 @@ h4,
     "Inter",
     -apple-system,
     sans-serif;
+  color: var(--brand-royal);
   line-height: 1.2;
 }
 
 button {
   font-family: inherit;
+  color: inherit;
   cursor: pointer;
   border: none;
   background: none;
@@ -50,6 +56,7 @@ select,
 textarea {
   font-family: inherit;
   font-size: 0.9375rem;
+  color: var(--brand-royal);
 }
 
 :focus-visible {
@@ -77,6 +84,7 @@ textarea {
   }
 }
 
+/* Status & Division Indicators */
 .pgt-dot-green {
   width: 8px;
   height: 8px;
@@ -86,9 +94,32 @@ textarea {
   flex-shrink: 0;
 }
 
+.pgt-dot-ocean {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--brand-ocean);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.pgt-dot-royal {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--brand-royal);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
 /* In-app links rendered by <PageLink> */
 .pgt-link {
   color: inherit;
   text-decoration: none;
   cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.pgt-link:hover {
+  color: var(--brand-ocean);
 }

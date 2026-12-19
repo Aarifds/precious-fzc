@@ -1,12 +1,123 @@
+/* Company Logo — Eye-Catching Showcase (Strict 4-Color Palette) */
+.pgt-logo-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid rgba(41, 59, 145, 0.22);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+/* Subtle 4-color gradient rim along the top edge */
+.pgt-logo-badge::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--brand-royal) 0%,
+    var(--brand-green) 38%,
+    var(--brand-ocean) 72%,
+    var(--brand-slate-gray) 100%
+  );
+}
+
+/* Diagonal sheen sweep across the logo on hover */
+.pgt-logo-ring {
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(22, 112, 171, 0.14),
+    rgba(39, 155, 69, 0.18),
+    transparent
+  );
+  transform: skewX(-22deg);
+  transition: left 0.55s ease;
+  pointer-events: none;
+}
+
+.pgt-logo-badge:hover {
+  transform: translateY(-1px);
+  border-color: var(--brand-green);
+  box-shadow: var(--shadow-md);
+}
+
+.pgt-logo-badge:hover .pgt-logo-ring {
+  left: 140%;
+}
+
 .pgt-logo {
-  width: 80px;
+  position: relative;
+  z-index: 1;
+  width: 88px;
   height: auto;
   object-fit: contain;
   display: block;
+  transition: transform 0.24s ease;
 }
 
 @media (min-width: 640px) {
   .pgt-logo {
-    width: 100px;
+    width: 112px;
+  }
+}
+
+.pgt-logo-badge:hover .pgt-logo {
+  transform: scale(1.04);
+}
+
+/* Compact status dot in the bottom-right corner */
+.pgt-logo-indicator {
+  position: relative;
+  z-index: 1;
+  width: 7px;
+  height: 7px;
+  margin-left: 0.35rem;
+  border-radius: 999px;
+  background-color: var(--brand-green);
+  box-shadow: 0 0 0 0 rgba(39, 155, 69, 0.6);
+  animation: pgt-logo-pulse 2.4s infinite;
+  flex-shrink: 0;
+}
+
+@keyframes pgt-logo-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(39, 155, 69, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(39, 155, 69, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(39, 155, 69, 0);
+  }
+}
+
+/* Keep the white badge crisp inside the dark footer */
+.pgt-footer-logo-box .pgt-logo-badge {
+  border-color: rgba(41, 59, 145, 0.25);
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pgt-logo-badge,
+  .pgt-logo-ring,
+  .pgt-logo,
+  .pgt-logo-indicator {
+    animation: none;
+    transition: none;
   }
 }

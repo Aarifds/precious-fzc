@@ -1,23 +1,35 @@
-/* Brand palette and design tokens */
 :root {
+  /* Strict 4-Color Palette */
   --brand-royal: #293b91;
-  --brand-royal-dark: #1c296b;
-  --brand-royal-deep: #121b4a;
+  --brand-royal-dark: #293b91;
+  --brand-royal-deep: #293b91;
   --brand-green: #279b45;
-  --brand-green-dark: #1e7d37;
+  --brand-green-dark: #279b45;
   --brand-ocean: #1670ab;
-  --brand-ocean-dark: #115887;
+  --brand-ocean-dark: #1670ab;
   --brand-slate-gray: #999999;
-  --bg-page: #f8fafc;
+
+  /* Surfaces */
+  --bg-page: #ffffff;
   --bg-white: #ffffff;
-  --text-main: #1e293b;
-  --text-muted: #475569;
-  --text-light: #64748b;
-  --border-color: #e2e8f0;
-  --radius-sm: 0.5rem;
-  --radius-md: 0.75rem;
-  --radius-lg: 1rem;
-  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08);
-  --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
-  --shadow-lg: 0 12px 28px rgba(18, 27, 74, 0.16);
+  --bg-tint-royal: rgba(41, 59, 145, 0.04);
+  --bg-tint-green: rgba(39, 155, 69, 0.06);
+  --bg-tint-ocean: rgba(22, 112, 171, 0.06);
+
+  /* Typography & Borders */
+  --text-main: #293b91;
+  --text-muted: #999999;
+  --text-light: rgba(153, 153, 153, 0.85);
+  --border-color: rgba(41, 59, 145, 0.14);
+  --border-strong: rgba(41, 59, 145, 0.3);
+
+  /* Sharper, Modern Architectural Geometry */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  /* Crisp Layered Shadows (No muddy blur) */
+  --shadow-sm: 0 2px 0 rgba(41, 59, 145, 0.06);
+  --shadow-md: 0 8px 24px rgba(41, 59, 145, 0.08);
+  --shadow-lg: 0 20px 44px rgba(41, 59, 145, 0.16);
 }
