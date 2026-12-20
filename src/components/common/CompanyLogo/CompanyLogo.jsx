@@ -1,3 +1,5 @@
+"use client";
+
 export default function CompanyLogo({ className = "pgt-logo" }) {
   return (
     <img

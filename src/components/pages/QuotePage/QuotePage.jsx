@@ -1,10 +1,13 @@
+"use client";
+
 import { useState, useEffect } from "react";
 import { Upload, CheckCircle2 } from "lucide-react";
 import PageLink from "@/components/common/PageLink/PageLink.jsx";
 import { CATEGORIES } from "@/data/categories.js";
 
 export default function QuotePage({ initialCategory = "" }) {
-  const quoteCategory = initialCategory;
+  const queryCategory = initialCategory;
+  
   const [quoteSubmitted, setQuoteSubmitted] = useState(false);
   const [quoteErrors, setQuoteErrors] = useState({});
   const [quoteValues, setQuoteValues] = useState({
@@ -13,7 +16,7 @@ export default function QuotePage({ initialCategory = "" }) {
     companyName: "",
     phoneNumber: "",
     country: "",
-    category: initialCategory,
+    category: queryCategory,
     quantity: "",
     unitOfMeasure: "",
     destination: "",
@@ -25,8 +28,8 @@ export default function QuotePage({ initialCategory = "" }) {
 
   // Keep the selected category in step with the link that opened this page
   useEffect(() => {
-    setQuoteValues((prev) => ({ ...prev, category: initialCategory }));
-  }, [initialCategory]);
+    setQuoteValues((prev) => ({ ...prev, category: queryCategory }));
+  }, [queryCategory]);
 
   const handleQuoteSubmit = (e) => {
     e.preventDefault();

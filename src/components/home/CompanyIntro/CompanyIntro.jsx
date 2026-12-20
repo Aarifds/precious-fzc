@@ -1,3 +1,5 @@
+"use client";
+
 import { ArrowRight } from "lucide-react";
 import PageLink from "@/components/common/PageLink/PageLink.jsx";
 import { SITE_IMAGES } from "@/data/images.js";

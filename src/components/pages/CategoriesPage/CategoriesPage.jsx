@@ -1,3 +1,5 @@
+"use client";
+
 import { ArrowRight, Info } from "lucide-react";
 import PageLink from "@/components/common/PageLink/PageLink.jsx";
 import CategoryIcon from "@/components/common/CategoryIcon/CategoryIcon.jsx";

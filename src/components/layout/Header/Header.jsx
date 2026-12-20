@@ -1,4 +1,6 @@
-import { useLocation } from "@tanstack/react-router";
+"use client";
+
+import { usePathname } from "next/navigation";
 import { pageFromPath } from "@/lib/pages.js";
 import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -7,7 +9,7 @@ import PageLink from "@/components/common/PageLink/PageLink.jsx";
 import CompanyLogo from "@/components/common/CompanyLogo/CompanyLogo.jsx";
 
 export default function Header() {
-  const pathname = useLocation({ select: (location) => location.pathname });
+  const pathname = usePathname();
   const currentPage = pageFromPath(pathname);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   // The Operations menu shows on hover and keyboard focus through CSS alone (Header.css),

@@ -1,3 +1,5 @@
+"use client";
+
 import { Globe, Package, Search, Settings } from "lucide-react";
 
 export default function CategoryIcon({ type, size = 20 }) {

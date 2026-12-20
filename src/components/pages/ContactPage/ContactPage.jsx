@@ -1,9 +1,12 @@
+"use client";
+
 import { useState } from "react";
 import { MapPin } from "lucide-react";
 import PageLink from "@/components/common/PageLink/PageLink.jsx";
 
 export default function ContactPage({ initialSubject = "General Enquiry" }) {
-  const [contactRoute, setContactRoute] = useState(initialSubject || "General Enquiry");
+  const selectedInitialSubject = initialSubject;
+  const [contactRoute, setContactRoute] = useState(selectedInitialSubject || "General Enquiry");
   const [contactSubmitted, setContactSubmitted] = useState(false);
   const [contactErrors, setContactErrors] = useState({});
   const [contactValues, setContactValues] = useState({
@@ -11,7 +14,7 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
     email: "",
     company: "",
     phone: "",
-    subject: initialSubject,
+    subject: selectedInitialSubject,
     message: "",
     consent: false,
   });
