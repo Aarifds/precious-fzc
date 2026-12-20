@@ -1,0 +1,1501 @@
+/*!*****************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/app/globals.css ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************/
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap");
+
+/* Global styles */
+
+/* Component styles */
+
+/*!**********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/variables.css ***!
+  \**********************************************************************************************************************************************************************************************************************************************************************/
+:root {
+  /* Strict 4-Color Palette */
+  --brand-royal: #293b91;
+  --brand-royal-dark: #293b91;
+  --brand-royal-deep: #293b91;
+  --brand-green: #279b45;
+  --brand-green-dark: #279b45;
+  --brand-ocean: #1670ab;
+  --brand-ocean-dark: #1670ab;
+  --brand-slate-gray: #999999;
+
+  /* Surfaces */
+  --bg-page: #ffffff;
+  --bg-white: #ffffff;
+  --bg-tint-royal: rgba(41, 59, 145, 0.04);
+  --bg-tint-green: rgba(39, 155, 69, 0.06);
+  --bg-tint-ocean: rgba(22, 112, 171, 0.06);
+
+  /* Typography & Borders */
+  --text-main: #293b91;
+  --text-muted: #999999;
+  --text-light: rgba(153, 153, 153, 0.85);
+  --border-color: rgba(41, 59, 145, 0.14);
+  --border-strong: rgba(41, 59, 145, 0.3);
+
+  /* Sharper, Modern Architectural Geometry */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+
+  /* Crisp Layered Shadows (No muddy blur) */
+  --shadow-sm: 0 2px 0 rgba(41, 59, 145, 0.06);
+  --shadow-md: 0 8px 24px rgba(41, 59, 145, 0.08);
+  --shadow-lg: 0 20px 44px rgba(41, 59, 145, 0.16);
+}
+
+/*!*****************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/base.css ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************/
+/* Reset, typography and page container — Strict 4-Color Palette */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family:
+    "Inter",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  color: var(--brand-royal);
+  background-color: var(--bg-page);
+  line-height: 1.6;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-page);
+  color: var(--brand-royal);
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family:
+    "Plus Jakarta Sans",
+    "Inter",
+    -apple-system,
+    sans-serif;
+  color: var(--brand-royal);
+  line-height: 1.2;
+}
+
+button {
+  font-family: inherit;
+  color: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: 0.9375rem;
+  color: var(--brand-royal);
+}
+
+:focus-visible {
+  outline: 2px solid var(--brand-green);
+  outline-offset: 2px;
+}
+
+/* Layout Container (Mobile-First) */
+.pgt-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+@media (min-width: 640px) {
+  .pgt-container {
+    padding: 0 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pgt-container {
+    padding: 0 2rem;
+  }
+}
+
+/* Status & Division Indicators */
+.pgt-dot-green {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--brand-green);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.pgt-dot-ocean {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--brand-ocean);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.pgt-dot-royal {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background-color: var(--brand-royal);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+/* In-app links rendered by <PageLink> */
+.pgt-link {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.pgt-link:hover {
+  color: var(--brand-ocean);
+}
+
+/*!********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/buttons.css ***!
+  \********************************************************************************************************************************************************************************************************************************************************************/
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: var(--radius-sm);
+  font-weight: 700;
+  font-size: 0.875rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  border: 2px solid transparent;
+  transition: all 0.18s ease;
+  text-decoration: none;
+}
+
+.btn-sm {
+  padding: 0.6rem 1.15rem;
+  font-size: 0.78rem;
+}
+
+.btn-royal {
+  background-color: var(--brand-royal);
+  color: #ffffff;
+  border-color: var(--brand-royal);
+}
+
+.btn-royal:hover {
+  background-color: var(--brand-ocean);
+  border-color: var(--brand-ocean);
+  transform: translateY(-2px);
+}
+
+.btn-green {
+  background-color: var(--brand-green);
+  color: #ffffff;
+  border-color: var(--brand-green);
+  box-shadow: 4px 4px 0 rgba(41, 59, 145, 0.25);
+}
+
+.btn-green:hover {
+  background-color: #ffffff;
+  color: var(--brand-green);
+  border-color: var(--brand-green);
+  transform: translate(-1px, -1px);
+  box-shadow: 6px 6px 0 var(--brand-green);
+}
+
+.btn-white {
+  background-color: #ffffff;
+  color: var(--brand-royal);
+  border-color: #ffffff;
+}
+
+.btn-white:hover {
+  background-color: transparent;
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+.btn-outline-royal {
+  background-color: transparent;
+  color: var(--brand-royal);
+  border-color: var(--brand-royal);
+}
+
+.btn-outline-royal:hover {
+  background-color: var(--brand-royal);
+  color: #ffffff;
+}
+
+.btn-outline-ocean {
+  background-color: transparent;
+  color: var(--brand-ocean);
+  border-color: var(--brand-ocean);
+}
+
+.btn-outline-ocean:hover {
+  background-color: var(--brand-ocean);
+  color: #ffffff;
+}
+
+/*!*****************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/hero.css ***!
+  \*****************************************************************************************************************************************************************************************************************************************************************/
+/* Hero — High-Contrast Industrial Eco-Trade Showcase */
+.pgt-hero {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--brand-royal);
+  background-image: linear-gradient(
+    125deg,
+    var(--brand-royal) 0%,
+    var(--brand-royal) 58%,
+    var(--brand-ocean) 100%
+  );
+  color: #ffffff;
+  border-bottom: 6px solid var(--brand-green);
+  padding: 4.5rem 0 5rem;
+}
+
+/* Subtle architectural grid lines across hero */
+.pgt-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@media (min-width: 640px) {
+  .pgt-hero {
+    padding: 6rem 0 6.5rem;
+  }
+}
+
+.pgt-hero-bg-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.12;
+  mix-blend-mode: luminosity;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.pgt-hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 3rem;
+  gap: 3rem;
+  align-items: center;
+}
+
+@media (min-width: 1024px) {
+  .pgt-hero-grid {
+    grid-template-columns: 7fr 5fr;
+    gap: 4rem;
+  }
+}
+
+.pgt-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: var(--radius-sm);
+  background: var(--brand-green);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.pgt-hero-title {
+  font-size: 2.35rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.06;
+  color: #ffffff;
+  margin-top: 1.25rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .pgt-hero-title {
+    font-size: 3.35rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .pgt-hero-title {
+    font-size: 3.8rem;
+  }
+}
+
+.text-emerald-accent {
+  color: #ffffff;
+  background: linear-gradient(transparent 62%, var(--brand-green) 62%);
+  padding: 0 0.15rem;
+}
+
+.pgt-hero-copy {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 38rem;
+  margin-bottom: 2rem;
+  padding-left: 1rem;
+  border-left: 3px solid var(--brand-green);
+}
+
+@media (min-width: 640px) {
+  .pgt-hero-copy {
+    font-size: 1.15rem;
+  }
+}
+
+.pgt-btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.875rem;
+}
+
+/* Sharp offset framed hero card */
+.pgt-hero-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 2px solid #ffffff;
+  box-shadow: 12px 12px 0 var(--brand-green);
+  background: #ffffff;
+}
+
+.pgt-hero-card img {
+  width: 100%;
+  height: 17rem;
+  object-fit: cover;
+  display: block;
+}
+
+@media (min-width: 640px) {
+  .pgt-hero-card img {
+    height: 21rem;
+  }
+}
+
+.pgt-hero-card-footer {
+  padding: 1.15rem 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background-color: #ffffff;
+  border-top: 2px solid var(--brand-royal);
+  color: var(--brand-royal);
+  font-weight: 600;
+}
+
+.pgt-brand-dots {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.pgt-brand-dots span {
+  width: 12px;
+  height: 12px;
+  border-radius: 2px;
+}
+
+.pgt-brand-dots span:nth-child(1) {
+  background: var(--brand-royal);
+}
+.pgt-brand-dots span:nth-child(2) {
+  background: var(--brand-green);
+}
+.pgt-brand-dots span:nth-child(3) {
+  background: var(--brand-ocean);
+}
+.pgt-brand-dots span:nth-child(4) {
+  background: var(--brand-slate-gray);
+}
+
+/*!*********************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/sections.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************/
+/* Sections */
+.pgt-section {
+  padding: 4.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+@media (min-width: 640px) {
+  .pgt-section {
+    padding: 6rem 0;
+  }
+}
+
+.bg-white {
+  background-color: #ffffff;
+}
+
+.bg-slate {
+  background-color: var(--bg-tint-royal);
+}
+
+.pgt-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid currentColor;
+}
+
+.eyebrow-ocean {
+  color: var(--brand-ocean);
+}
+.eyebrow-green {
+  color: var(--brand-green);
+}
+.eyebrow-emerald {
+  color: var(--brand-green);
+}
+
+.pgt-h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--brand-royal);
+  letter-spacing: -0.025em;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 640px) {
+  .pgt-h2 {
+    font-size: 2.65rem;
+  }
+}
+
+.pgt-lead {
+  font-size: 1.05rem;
+  color: var(--brand-slate-gray);
+  max-width: 44rem;
+  line-height: 1.65;
+}
+
+/*!******************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/grids.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************/
+/* Grids (Mobile-first 1 col -> Tablet 2 col -> Desktop 3/4/5/6 col) */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 2rem;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 1.5rem;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 1.5rem;
+  gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.grid-5 {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 1rem;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .grid-5 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-5 {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+.grid-6 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 1rem;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .grid-6 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid-6 {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/*!******************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/cards.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************/
+/* Cards — Bold Editorial Industrial Style */
+.pgt-card {
+  background: #ffffff;
+  border: 1px solid var(--border-strong);
+  border-top: 4px solid var(--brand-royal);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    border-top-color 0.2s ease;
+}
+
+.pgt-card:hover {
+  transform: translateY(-4px);
+  border-top-color: var(--brand-green);
+  box-shadow: var(--shadow-md);
+}
+
+.pgt-card-img-wrap {
+  position: relative;
+  height: 12.5rem;
+  overflow: hidden;
+  background: var(--bg-tint-royal);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.pgt-card-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease;
+}
+
+.pgt-card:hover .pgt-card-img-wrap img {
+  transform: scale(1.06);
+}
+
+.pgt-badge-float {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  right: auto;
+  background: var(--brand-royal);
+  color: #ffffff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-sm);
+  border: none;
+}
+
+.pgt-card-body {
+  padding: 1.75rem;
+}
+
+.pgt-card-footer {
+  padding: 1rem 1.75rem;
+  border-top: 1px solid var(--border-color);
+  background-color: var(--bg-tint-ocean);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.pgt-icon-box {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--brand-green);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  box-shadow: 4px 4px 0 rgba(41, 59, 145, 0.14);
+}
+
+.pgt-card-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  color: var(--brand-royal);
+  margin-bottom: 0.5rem;
+}
+
+.pgt-card-text {
+  font-size: 0.9rem;
+  color: var(--brand-slate-gray);
+  line-height: 1.6;
+}
+
+/*!*******************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/notice.css ***!
+  \*******************************************************************************************************************************************************************************************************************************************************************/
+/* Notice Banner — Strict 4-Color Palette */
+.pgt-notice-banner {
+  border-radius: var(--radius-md);
+  background-color: rgba(22, 112, 171, 0.08);
+  border: 1px solid rgba(22, 112, 171, 0.35);
+  border-left: 4px solid var(--brand-ocean);
+  padding: 1.125rem 1.25rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.875rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--brand-royal);
+  margin-bottom: 2rem;
+}
+
+/* Recycling / Compliance / Sustainability Notice Variant */
+.pgt-notice-banner--green {
+  background-color: rgba(39, 155, 69, 0.08);
+  border-color: rgba(39, 155, 69, 0.4);
+  border-left-color: var(--brand-green);
+}
+
+/* Neutral / General Info Notice Variant */
+.pgt-notice-banner--neutral {
+  background-color: rgba(153, 153, 153, 0.08);
+  border-color: var(--border-color);
+  border-left-color: var(--brand-slate-gray);
+}
+
+/*!******************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/styles/forms.css ***!
+  \******************************************************************************************************************************************************************************************************************************************************************/
+/* Forms — Strict 4-Color Palette */
+.pgt-form-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 2.5rem;
+  gap: 2.5rem;
+}
+
+@media (min-width: 1024px) {
+  .pgt-form-layout {
+    grid-template-columns: 8fr 4fr;
+  }
+}
+
+.pgt-form-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-top: 3px solid var(--brand-green);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+@media (min-width: 640px) {
+  .pgt-form-card {
+    padding: 2.5rem;
+  }
+}
+
+.pgt-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 1.25rem;
+  gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .pgt-form-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.pgt-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.pgt-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--brand-royal);
+}
+
+.pgt-req {
+  color: var(--brand-green);
+}
+
+.pgt-input,
+.pgt-select,
+.pgt-textarea {
+  width: 100%;
+  padding: 0.65rem 0.875rem;
+  border: 1px solid rgba(153, 153, 153, 0.5);
+  border-radius: var(--radius-sm);
+  background: var(--bg-white);
+  color: var(--brand-royal);
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.pgt-input::placeholder,
+.pgt-textarea::placeholder {
+  color: var(--brand-slate-gray);
+}
+
+.pgt-input:focus,
+.pgt-select:focus,
+.pgt-textarea:focus {
+  outline: none;
+  border-color: var(--brand-ocean);
+  box-shadow: 0 0 0 3px rgba(22, 112, 171, 0.15);
+}
+
+.pgt-error-msg {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--brand-royal);
+}
+
+.pgt-success-box {
+  border-radius: var(--radius-md);
+  background-color: rgba(39, 155, 69, 0.1);
+  border: 1px solid rgba(39, 155, 69, 0.45);
+  color: var(--brand-royal);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.pgt-sidebar-card {
+  border-radius: var(--radius-lg);
+  background-color: var(--brand-royal);
+  background-image: linear-gradient(
+    160deg,
+    var(--brand-royal) 0%,
+    var(--brand-ocean) 100%
+  );
+  color: #ffffff;
+  padding: 1.75rem;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.pgt-placeholder-box {
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.pgt-placeholder-light {
+  padding: 0.875rem 1rem;
+  border-radius: var(--radius-sm);
+  background: rgba(22, 112, 171, 0.06);
+  border: 1px solid var(--border-color);
+}
+
+.pgt-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.8rem;
+}
+
+/*!***********************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/components/common/CompanyLogo/CompanyLogo.css ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************************/
+/* Company Logo — Eye-Catching Showcase (Strict 4-Color Palette) */
+.pgt-logo-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem 0.65rem;
+  border-radius: var(--radius-md);
+  background: #ffffff;
+  border: 1px solid rgba(41, 59, 145, 0.22);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  transition:
+    transform 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+/* Subtle 4-color gradient rim along the top edge */
+.pgt-logo-badge::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--brand-royal) 0%,
+    var(--brand-green) 38%,
+    var(--brand-ocean) 72%,
+    var(--brand-slate-gray) 100%
+  );
+}
+
+/* Diagonal sheen sweep across the logo on hover */
+.pgt-logo-ring {
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(22, 112, 171, 0.14),
+    rgba(39, 155, 69, 0.18),
+    transparent
+  );
+  transform: skewX(-22deg);
+  transition: left 0.55s ease;
+  pointer-events: none;
+}
+
+.pgt-logo-badge:hover {
+  transform: translateY(-1px);
+  border-color: var(--brand-green);
+  box-shadow: var(--shadow-md);
+}
+
+.pgt-logo-badge:hover .pgt-logo-ring {
+  left: 140%;
+}
+
+.pgt-logo {
+  position: relative;
+  z-index: 1;
+  width: 88px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.24s ease;
+}
+
+@media (min-width: 640px) {
+  .pgt-logo {
+    width: 112px;
+  }
+}
+
+.pgt-logo-badge:hover .pgt-logo {
+  transform: scale(1.04);
+}
+
+/* Compact status dot in the bottom-right corner */
+.pgt-logo-indicator {
+  position: relative;
+  z-index: 1;
+  width: 7px;
+  height: 7px;
+  margin-left: 0.35rem;
+  border-radius: 999px;
+  background-color: var(--brand-green);
+  box-shadow: 0 0 0 0 rgba(39, 155, 69, 0.6);
+  animation: pgt-logo-pulse 2.4s infinite;
+  flex-shrink: 0;
+}
+
+@keyframes pgt-logo-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(39, 155, 69, 0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 6px rgba(39, 155, 69, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(39, 155, 69, 0);
+  }
+}
+
+/* Keep the white badge crisp inside the dark footer */
+.pgt-footer-logo-box .pgt-logo-badge {
+  border-color: rgba(41, 59, 145, 0.25);
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pgt-logo-badge,
+  .pgt-logo-ring,
+  .pgt-logo,
+  .pgt-logo-indicator {
+    animation: none;
+    transition: none;
+  }
+}
+
+/*!*************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/components/layout/Header/Header.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************/
+/* Sticky Header — Strict 4-Color Palette */
+.pgt-header {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background-color: rgba(255, 255, 255, 0.96);
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.pgt-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 5rem;
+}
+
+.pgt-logo-btn {
+  display: flex;
+  align-items: center;
+  padding: 0.25rem 0;
+}
+
+/* Desktop Nav */
+.pgt-nav-desktop {
+  display: none;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+@media (min-width: 1024px) {
+  .pgt-nav-desktop {
+    display: flex;
+  }
+}
+
+.pgt-nav-link {
+  padding: 0.5rem 0.875rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--brand-royal);
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.pgt-nav-link:hover {
+  color: var(--brand-ocean);
+  background-color: rgba(22, 112, 171, 0.08);
+}
+
+.pgt-nav-link.active {
+  color: var(--brand-green);
+  background-color: rgba(39, 155, 69, 0.08);
+  font-weight: 600;
+}
+
+/* Operations Dropdown */
+.pgt-dropdown {
+  position: relative;
+}
+
+.pgt-dropdown-menu {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 0.25rem);
+  width: 16.5rem;
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 0.5rem 0;
+  z-index: 50;
+  /* Hidden until the menu is hovered, focused or pinned open by a click */
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(6px);
+  transition:
+    opacity 0.16s ease,
+    transform 0.16s ease,
+    visibility 0.16s;
+}
+
+.pgt-dropdown:hover > .pgt-dropdown-menu,
+.pgt-dropdown:focus-within > .pgt-dropdown-menu,
+.pgt-dropdown.is-open > .pgt-dropdown-menu {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* After a link is chosen or Escape is pressed, stay closed until the pointer leaves */
+.pgt-dropdown.is-dismissed > .pgt-dropdown-menu {
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+/* Covers the gap under the button so the menu stays open while the mouse moves down to it */
+.pgt-dropdown-menu::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -0.5rem;
+  height: 0.5rem;
+}
+
+.pgt-dropdown-label {
+  padding: 0.375rem 0.875rem;
+  font-size: 0.6875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand-slate-gray);
+}
+
+.pgt-dropdown-item {
+  width: 100%;
+  text-align: left;
+  padding: 0.625rem 0.875rem;
+  display: flex;
+  flex-direction: column;
+  transition: background-color 0.15s ease;
+}
+
+.pgt-dropdown-item:hover {
+  background-color: rgba(39, 155, 69, 0.07);
+}
+
+.pgt-dropdown-item-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--brand-royal);
+}
+
+.pgt-dropdown-item-sub {
+  font-size: 0.75rem;
+  color: var(--brand-slate-gray);
+}
+
+/* Header Actions */
+.pgt-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.pgt-header-cta {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .pgt-header-cta {
+    display: inline-flex;
+  }
+}
+
+.pgt-mobile-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.625rem;
+  border-radius: var(--radius-sm);
+  color: var(--brand-royal);
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.pgt-mobile-toggle:hover {
+  border-color: var(--brand-ocean);
+  background-color: rgba(22, 112, 171, 0.06);
+}
+
+@media (min-width: 1024px) {
+  .pgt-mobile-toggle {
+    display: none;
+  }
+}
+
+/* Mobile Drawer */
+.pgt-mobile-menu {
+  background: var(--bg-white);
+  border-top: 1px solid var(--border-color);
+  padding: 1rem 1rem 1.5rem;
+  box-shadow: var(--shadow-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.pgt-mobile-link {
+  text-align: left;
+  padding: 0.625rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--brand-royal);
+  transition:
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.pgt-mobile-link:hover {
+  color: var(--brand-ocean);
+  background-color: rgba(22, 112, 171, 0.08);
+}
+
+.pgt-mobile-group-label {
+  padding: 0.5rem 0.75rem 0.25rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--brand-slate-gray);
+}
+
+/*!*************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/components/layout/Footer/Footer.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************/
+/* Footer — Strict 4-Color Palette */
+.pgt-footer {
+  background-color: var(--brand-royal);
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: auto;
+}
+
+.pgt-color-strip {
+  height: 6px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.pgt-color-strip span:nth-child(1) {
+  background-color: var(--brand-royal);
+}
+
+.pgt-color-strip span:nth-child(2) {
+  background-color: var(--brand-green);
+}
+
+.pgt-color-strip span:nth-child(3) {
+  background-color: var(--brand-ocean);
+}
+
+.pgt-color-strip span:nth-child(4) {
+  background-color: var(--brand-slate-gray);
+}
+
+.pgt-footer-grid {
+  padding-top: 3.5rem;
+  padding-bottom: 3.5rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 2.5rem;
+  gap: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  .pgt-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .pgt-footer-grid {
+    grid-template-columns: 4fr 2fr 3fr 3fr;
+  }
+}
+
+.pgt-footer-logo-box {
+  display: inline-block;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.5rem 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.pgt-footer-h3 {
+  color: #ffffff;
+  font-size: 0.825rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.875rem;
+}
+
+.pgt-footer-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  font-size: 0.875rem;
+}
+
+.pgt-footer-list a,
+.pgt-footer-list button {
+  color: rgba(255, 255, 255, 0.82);
+  text-align: left;
+  transition: color 0.15s ease;
+}
+
+.pgt-footer-list a:hover,
+.pgt-footer-list button:hover {
+  color: var(--brand-green);
+}
+
+.pgt-footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.625rem;
+  font-size: 0.825rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.pgt-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 0.75rem;
+  color: var(--brand-slate-gray);
+}
+
+@media (min-width: 640px) {
+  .pgt-footer-bottom {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/*!*************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/components/home/MarketsTeaser/MarketsTeaser.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************************************************/
+/* Markets Banner Card — Strict 4-Color Palette */
+.pgt-split-banner {
+  border-radius: var(--radius-lg);
+  background-color: var(--brand-royal);
+  background-image:
+    radial-gradient(
+      circle at 12% 18%,
+      rgba(39, 155, 69, 0.24) 0%,
+      transparent 48%
+    ),
+    linear-gradient(135deg, var(--brand-royal) 0%, var(--brand-ocean) 100%);
+  color: #ffffff;
+  border: 1px solid rgba(41, 59, 145, 0.28);
+  border-top: 3px solid var(--brand-green);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  display: grid;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+  .pgt-split-banner {
+    grid-template-columns: 7fr 5fr;
+  }
+}
+
+.pgt-split-banner-content {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+}
+
+@media (min-width: 640px) {
+  .pgt-split-banner-content {
+    padding: 3rem;
+  }
+}
+
+.pgt-split-banner-content h2,
+.pgt-split-banner-content h3 {
+  color: #ffffff;
+}
+
+.pgt-split-banner-content p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.pgt-split-banner img {
+  width: 100%;
+  height: 100%;
+  min-height: 15rem;
+  object-fit: cover;
+  display: block;
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+  transition: transform 0.35s ease;
+}
+
+.pgt-split-banner:hover img {
+  transform: scale(1.03);
+}
+
+/*!************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[14].oneOf[10].use[3]!./src/components/pages/OfferingDetailPage/OfferingDetailPage.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* Key Info Table — Strict 4-Color Palette */
+.pgt-dl-card {
+  border-radius: var(--radius-lg);
+  background: var(--bg-white);
+  border: 1px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.pgt-dl-header {
+  background-color: var(--brand-royal);
+  background-image: linear-gradient(
+    90deg,
+    var(--brand-royal) 0%,
+    var(--brand-ocean) 100%
+  );
+  color: #ffffff;
+  border-bottom: 3px solid var(--brand-green);
+  padding: 1rem 1.5rem;
+}
+
+.pgt-dl-row {
+  padding: 0.875rem 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  background-color: var(--bg-white);
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 0.25rem;
+  gap: 0.25rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--brand-royal);
+  transition: background-color 0.15s ease;
+}
+
+.pgt-dl-row:nth-child(even) {
+  background-color: rgba(22, 112, 171, 0.03);
+}
+
+.pgt-dl-row:hover {
+  background-color: rgba(39, 155, 69, 0.05);
+}
+
+@media (min-width: 640px) {
+  .pgt-dl-row {
+    grid-template-columns: 1fr 2fr;
+    gap: 1rem;
+  }
+}
+
+.pgt-dl-row dt,
+.pgt-dl-label {
+  font-weight: 600;
+  color: var(--brand-royal);
+}
+
+.pgt-dl-row dd,
+.pgt-dl-value {
+  color: var(--brand-slate-gray);
+}
+
+.pgt-dl-row:last-child {
+  border-bottom: none;
+}
+
