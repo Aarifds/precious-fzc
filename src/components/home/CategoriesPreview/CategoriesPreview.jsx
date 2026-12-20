@@ -24,9 +24,9 @@ export default function CategoriesPreview() {
             <span className="pgt-eyebrow eyebrow-green">Trading Portfolio</span>
             <h2 className="pgt-h2">Explore Our Trading Categories</h2>
             <p className="pgt-lead">
-              Discover the product areas and trading solutions that Precious General Trading FZC
-              offers. Category information will be updated as the company’s approved portfolio is
-              confirmed.
+              Discover the product areas and trading solutions that Precious
+              General Trading FZC offers. Category information will be updated
+              as the company’s approved portfolio is confirmed.
             </p>
           </div>
           <PageLink className="btn btn-outline-royal" page="categories">
@@ -46,10 +46,12 @@ export default function CategoriesPreview() {
               <div>
                 <div className="pgt-card-img-wrap">
                   <img src={cat.image} alt={cat.imageAlt} loading="lazy" />
-                  <span className="pgt-badge-float">Placeholder</span>
                 </div>
                 <div className="pgt-card-body">
-                  <div className="pgt-icon-box" style={{ backgroundColor: cat.accentColor }}>
+                  <div
+                    className="pgt-icon-box"
+                    style={{ backgroundColor: cat.accentColor }}
+                  >
                     <CategoryIcon type={cat.iconType} />
                   </div>
                   <h3 className="pgt-card-title">{cat.name}</h3>

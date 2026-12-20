@@ -41,22 +41,6 @@
   transform: scale(1.06);
 }
 
-.pgt-badge-float {
-  position: absolute;
-  top: 0.75rem;
-  left: 0.75rem;
-  right: auto;
-  background: var(--brand-royal);
-  color: #ffffff;
-  font-size: 0.65rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  padding: 0.3rem 0.65rem;
-  border-radius: var(--radius-sm);
-  border: none;
-}
-
 .pgt-card-body {
   padding: 1.75rem;
 }

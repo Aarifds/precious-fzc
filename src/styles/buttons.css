@@ -26,8 +26,8 @@
 }
 
 .btn-royal:hover {
-  background-color: var(--brand-ocean);
   border-color: var(--brand-ocean);
+  color: #ffffff;
   transform: translateY(-2px);
 }
 

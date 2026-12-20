@@ -31,24 +31,6 @@ export default function Footer() {
             trading solutions, sourcing opportunities and long-term commercial
             relationships.
           </p>
-          <span
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.4rem",
-              fontSize: "0.72rem",
-              color: "#6EE7B7",
-              background: "rgba(255,255,255,0.06)",
-              border: "1px solid rgba(255,255,255,0.12)",
-              padding: "0.35rem 0.65rem",
-              borderRadius: "0.4rem",
-            }}
-          >
-            <span className="pgt-dot-green" />
-            <span>
-              [Approved Company Summary &amp; Licence Details Pending]
-            </span>
-          </span>
         </div>
 
         <div>

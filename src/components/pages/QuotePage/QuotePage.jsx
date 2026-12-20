@@ -7,7 +7,7 @@ import { CATEGORIES } from "@/data/categories.js";
 
 export default function QuotePage({ initialCategory = "" }) {
   const queryCategory = initialCategory;
-  
+
   const [quoteSubmitted, setQuoteSubmitted] = useState(false);
   const [quoteErrors, setQuoteErrors] = useState({});
   const [quoteValues, setQuoteValues] = useState({
@@ -36,7 +36,8 @@ export default function QuotePage({ initialCategory = "" }) {
     if (quoteValues.honeypot.trim() !== "") return;
 
     const errs = {};
-    if (!quoteValues.fullName.trim()) errs.fullName = "Please enter your full name.";
+    if (!quoteValues.fullName.trim())
+      errs.fullName = "Please enter your full name.";
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(quoteValues.businessEmail.trim())) {
       errs.businessEmail = "Please enter a valid business email address.";
     }
@@ -56,12 +57,17 @@ export default function QuotePage({ initialCategory = "" }) {
   return (
     <>
       <section className="pgt-hero">
-        <div className="pgt-container" style={{ position: "relative", zIndex: 2 }}>
-          <span className="pgt-eyebrow eyebrow-emerald">Commercial Enquiry</span>
+        <div
+          className="pgt-container"
+          style={{ position: "relative", zIndex: 2 }}
+        >
+          <span className="pgt-eyebrow eyebrow-emerald">
+            Commercial Enquiry
+          </span>
           <h1 className="pgt-hero-title">Request a Quote</h1>
           <p className="pgt-hero-copy">
-            Tell us about your requirement. Share the product or category, quantity and destination,
-            and our team will review your enquiry.
+            Tell us about your requirement. Share the product or category,
+            quantity and destination, and our team will review your enquiry.
           </p>
         </div>
       </section>
@@ -79,12 +85,14 @@ export default function QuotePage({ initialCategory = "" }) {
                   }}
                 >
                   <CheckCircle2 size={26} color="#279B45" />
-                  <h2 style={{ fontSize: "1.25rem", color: "#293B91" }}>Enquiry Submitted</h2>
+                  <h2 style={{ fontSize: "1.25rem", color: "#293B91" }}>
+                    Enquiry Submitted
+                  </h2>
                 </div>
                 <p style={{ color: "#334155" }}>
-                  Thank you for contacting Precious General Trading FZC. Your enquiry has been
-                  submitted. Our team will review the information and contact you using the details
-                  provided.
+                  Thank you for contacting Precious General Trading FZC. Your
+                  enquiry has been submitted. Our team will review the
+                  information and contact you using the details provided.
                 </p>
                 <div>
                   <button
@@ -133,9 +141,12 @@ export default function QuotePage({ initialCategory = "" }) {
                     paddingBottom: "0.75rem",
                   }}
                 >
-                  <h2 style={{ fontSize: "1.25rem", color: "#293B91" }}>Requirement Details</h2>
+                  <h2 style={{ fontSize: "1.25rem", color: "#293B91" }}>
+                    Requirement Details
+                  </h2>
                   <p style={{ fontSize: "0.78rem", color: "#64748B" }}>
-                    Fields marked with <span className="pgt-req">*</span> are required.
+                    Fields marked with <span className="pgt-req">*</span> are
+                    required.
                   </p>
                 </div>
 
@@ -158,7 +169,9 @@ export default function QuotePage({ initialCategory = "" }) {
                       }
                     />
                     {quoteErrors.fullName && (
-                      <span className="pgt-error-msg">{quoteErrors.fullName}</span>
+                      <span className="pgt-error-msg">
+                        {quoteErrors.fullName}
+                      </span>
                     )}
                   </div>
 
@@ -180,7 +193,9 @@ export default function QuotePage({ initialCategory = "" }) {
                       }
                     />
                     {quoteErrors.businessEmail && (
-                      <span className="pgt-error-msg">{quoteErrors.businessEmail}</span>
+                      <span className="pgt-error-msg">
+                        {quoteErrors.businessEmail}
+                      </span>
                     )}
                   </div>
 
@@ -248,7 +263,7 @@ export default function QuotePage({ initialCategory = "" }) {
                     <select
                       id="q-category"
                       className="pgt-select"
-                      value={quoteValues.category || quoteCategory}
+                      value={quoteValues.category || initialCategory}
                       onChange={(e) =>
                         setQuoteValues({
                           ...quoteValues,
@@ -262,7 +277,9 @@ export default function QuotePage({ initialCategory = "" }) {
                           {c.name}
                         </option>
                       ))}
-                      <option value="Other / Custom Requirement">Other / Custom Requirement</option>
+                      <option value="Other / Custom Requirement">
+                        Other / Custom Requirement
+                      </option>
                     </select>
                   </div>
 
@@ -326,7 +343,9 @@ export default function QuotePage({ initialCategory = "" }) {
                   <div className="pgt-field">
                     <label className="pgt-label" htmlFor="q-delivery">
                       Target Delivery Date{" "}
-                      <span style={{ color: "#94A3B8", fontWeight: 400 }}>(optional)</span>
+                      <span style={{ color: "#94A3B8", fontWeight: 400 }}>
+                        (optional)
+                      </span>
                     </label>
                     <input
                       id="q-delivery"
@@ -361,14 +380,18 @@ export default function QuotePage({ initialCategory = "" }) {
                     }
                   />
                   {quoteErrors.enquiryDetails && (
-                    <span className="pgt-error-msg">{quoteErrors.enquiryDetails}</span>
+                    <span className="pgt-error-msg">
+                      {quoteErrors.enquiryDetails}
+                    </span>
                   )}
                 </div>
 
                 <div className="pgt-field">
                   <label className="pgt-label" htmlFor="q-file">
                     Specifications / Reference Document{" "}
-                    <span style={{ color: "#94A3B8", fontWeight: 400 }}>(optional)</span>
+                    <span style={{ color: "#94A3B8", fontWeight: 400 }}>
+                      (optional)
+                    </span>
                   </label>
                   <div
                     style={{
@@ -393,9 +416,15 @@ export default function QuotePage({ initialCategory = "" }) {
                       }}
                     >
                       <Upload size={16} color="#1670AB" />
-                      <span>Attach specification sheet or BOQ (PDF, DOCX, XLSX)</span>
+                      <span>
+                        Attach specification sheet or BOQ (PDF, DOCX, XLSX)
+                      </span>
                     </div>
-                    <input id="q-file" type="file" style={{ fontSize: "0.8rem" }} />
+                    <input
+                      id="q-file"
+                      type="file"
+                      style={{ fontSize: "0.8rem" }}
+                    />
                   </div>
                 </div>
 
@@ -437,8 +466,9 @@ export default function QuotePage({ initialCategory = "" }) {
                       style={{ marginTop: "0.2rem" }}
                     />
                     <span>
-                      I acknowledge that the information provided will be used by Precious General
-                      Trading FZC to review and respond to my enquiry in accordance with the{" "}
+                      I acknowledge that the information provided will be used
+                      by Precious General Trading FZC to review and respond to
+                      my enquiry in accordance with the{" "}
                       <PageLink
                         type="button"
                         page="privacy"
@@ -475,9 +505,12 @@ export default function QuotePage({ initialCategory = "" }) {
             }}
           >
             <div className="pgt-sidebar-card">
-              <h2 style={{ fontSize: "1.25rem", fontWeight: 700 }}>Alternative Contact</h2>
+              <h2 style={{ fontSize: "1.25rem", fontWeight: 700 }}>
+                Alternative Contact
+              </h2>
               <p style={{ fontSize: "0.875rem", color: "#E2E8F0" }}>
-                If you prefer, contact us directly using the approved channels below:
+                If you prefer, contact us directly using the approved channels
+                below:
               </p>
               <div className="pgt-placeholder-box">
                 <span
@@ -508,8 +541,8 @@ export default function QuotePage({ initialCategory = "" }) {
                 <span className="pgt-mono">[Approved Phone Number]</span>
               </div>
               <p style={{ fontSize: "0.75rem", color: "#CBD5E1" }}>
-                Placeholder fields will be replaced with verified company contact details prior to
-                launch.
+                Placeholder fields will be replaced with verified company
+                contact details prior to launch.
               </p>
             </div>
           </div>
