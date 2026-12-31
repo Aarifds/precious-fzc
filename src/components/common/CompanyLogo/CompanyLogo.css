@@ -1,4 +1,3 @@
-/* Company Logo — Eye-Catching Showcase (Strict 4-Color Palette) */
 .pgt-logo-badge {
   position: relative;
   display: inline-flex;
@@ -6,7 +5,7 @@
   justify-content: center;
   padding: 0.3rem 0.65rem;
   border-radius: var(--radius-md);
-  background: #ffffff;
+  background: var(--bg-white);
   border: 1px solid rgba(41, 59, 145, 0.22);
   box-shadow: var(--shadow-sm);
   overflow: hidden;
@@ -16,7 +15,6 @@
     box-shadow 0.22s ease;
 }
 
-/* Subtle 4-color gradient rim along the top edge */
 .pgt-logo-badge::before {
   content: "";
   position: absolute;
@@ -31,7 +29,6 @@
   );
 }
 
-/* Diagonal sheen sweep across the logo on hover */
 .pgt-logo-ring {
   position: absolute;
   top: 0;
@@ -67,7 +64,6 @@
   height: auto;
   object-fit: contain;
   display: block;
-  transition: transform 0.24s ease;
 }
 
 @media (min-width: 640px) {
@@ -76,11 +72,6 @@
   }
 }
 
-.pgt-logo-badge:hover .pgt-logo {
-  transform: scale(1.04);
-}
-
-/* Compact status dot in the bottom-right corner */
 .pgt-logo-indicator {
   position: relative;
   z-index: 1;
@@ -106,16 +97,9 @@
   }
 }
 
-/* Keep the white badge crisp inside the dark footer */
-.pgt-footer-logo-box .pgt-logo-badge {
-  border-color: rgba(41, 59, 145, 0.25);
-  box-shadow: none;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .pgt-logo-badge,
   .pgt-logo-ring,
-  .pgt-logo,
   .pgt-logo-indicator {
     animation: none;
     transition: none;

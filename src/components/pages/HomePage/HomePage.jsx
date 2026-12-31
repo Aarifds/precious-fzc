@@ -1,23 +1,22 @@
-"use client";
-
-import HeroSection from "@/components/home/HeroSection/HeroSection.jsx";
-import CompanyIntro from "@/components/home/CompanyIntro/CompanyIntro.jsx";
-import CategoriesPreview from "@/components/home/CategoriesPreview/CategoriesPreview.jsx";
-import WhyChooseUs from "@/components/home/WhyChooseUs/WhyChooseUs.jsx";
-import BusinessApproach from "@/components/home/BusinessApproach/BusinessApproach.jsx";
-import MarketsTeaser from "@/components/home/MarketsTeaser/MarketsTeaser.jsx";
-import EnquiryCta from "@/components/home/EnquiryCta/EnquiryCta.jsx";
+import HeroSection from "@/components/home/HeroSection/HeroSection";
+import CategoriesPreview from "@/components/home/CategoriesPreview/CategoriesPreview";
+import MarketsTeaser from "@/components/home/MarketsTeaser/MarketsTeaser";
+import CompanyIntro from "@/components/home/CompanyIntro/CompanyIntro";
+import BusinessApproach from "@/components/home/BusinessApproach/BusinessApproach";
+import WhyChooseUs from "@/components/home/WhyChooseUs/WhyChooseUs";
+import EnquiryCta from "@/components/home/EnquiryCta/EnquiryCta";
+import PageTransition from "@/components/common/PageTransition/PageTransition";
 
 export default function HomePage() {
   return (
-    <>
+    <PageTransition>
       <HeroSection />
-      <CompanyIntro />
       <CategoriesPreview />
-      <WhyChooseUs />
-      <BusinessApproach />
       <MarketsTeaser />
+      <CompanyIntro />
+      <BusinessApproach />
+      <WhyChooseUs />
       <EnquiryCta />
-    </>
+    </PageTransition>
   );
 }

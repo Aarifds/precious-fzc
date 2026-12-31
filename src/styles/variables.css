@@ -1,35 +1,39 @@
 :root {
   /* Strict 4-Color Palette */
   --brand-royal: #293b91;
-  --brand-royal-dark: #293b91;
-  --brand-royal-deep: #293b91;
   --brand-green: #279b45;
-  --brand-green-dark: #279b45;
   --brand-ocean: #1670ab;
-  --brand-ocean-dark: #1670ab;
-  --brand-slate-gray: #999999;
-
-  /* Surfaces */
-  --bg-page: #ffffff;
+  --brand-slate-gray: #424242;
   --bg-white: #ffffff;
-  --bg-tint-royal: rgba(41, 59, 145, 0.04);
-  --bg-tint-green: rgba(39, 155, 69, 0.06);
-  --bg-tint-ocean: rgba(22, 112, 171, 0.06);
+
+  /* Mixed Circular-Trade Surfaces */
+  --eco-deep-teal: #113b4f;
+  --eco-emerald-soft: #e9f6ed;
+  --eco-ring-glow: rgba(39, 155, 69, 0.35);
+
+  /* Derived RGBA Tints */
+  --tint-royal-04: rgba(41, 59, 145, 0.04);
+  --tint-royal-14: rgba(41, 59, 145, 0.14);
+  --tint-royal-28: rgba(41, 59, 145, 0.28);
+  --tint-green-10: rgba(39, 155, 69, 0.1);
+  --tint-green-22: rgba(39, 155, 69, 0.22);
+  --tint-ocean-10: rgba(22, 112, 171, 0.1);
+  --tint-gray-25: rgba(153, 153, 153, 0.25);
 
   /* Typography & Borders */
-  --text-main: #293b91;
-  --text-muted: #999999;
-  --text-light: rgba(153, 153, 153, 0.85);
-  --border-color: rgba(41, 59, 145, 0.14);
-  --border-strong: rgba(41, 59, 145, 0.3);
+  --text-main: var(--brand-royal);
+  --text-muted: var(--brand-slate-gray);
+  --border-color: var(--tint-royal-14);
+  --border-strong: var(--tint-royal-28);
 
-  /* Sharper, Modern Architectural Geometry */
+  /* Industrial Geometry */
   --radius-sm: 4px;
-  --radius-md: 6px;
-  --radius-lg: 10px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --container-max: 1240px;
 
-  /* Crisp Layered Shadows (No muddy blur) */
+  /* Crisp Layered Shadows */
   --shadow-sm: 0 2px 0 rgba(41, 59, 145, 0.06);
-  --shadow-md: 0 8px 24px rgba(41, 59, 145, 0.08);
+  --shadow-md: 0 10px 26px rgba(41, 59, 145, 0.09);
   --shadow-lg: 0 20px 44px rgba(41, 59, 145, 0.16);
 }

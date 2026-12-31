@@ -39,7 +39,8 @@ h4,
     "Inter",
     -apple-system,
     sans-serif;
-  color: var(--brand-royal);
+  /* color: var(--brand-royal); */
+  color: #ffffff;
   line-height: 1.2;
 }
 

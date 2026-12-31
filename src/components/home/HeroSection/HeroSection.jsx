@@ -1,78 +1,73 @@
-"use client";
-
-import { motion } from "framer-motion";
-import PageLink from "@/components/common/PageLink/PageLink.jsx";
-import { SITE_IMAGES } from "@/data/images.js";
+import { ArrowRight, Globe, Recycle, ShieldCheck, Ship } from "lucide-react";
+import PageLink from "@/components/common/PageLink/PageLink";
 
 export default function HeroSection() {
   return (
     <section className="pgt-hero">
       <img
-        src={SITE_IMAGES.heroPort}
-        alt="International maritime trade terminal and logistics hub"
+        src="/hero-bg-recycling.jpeg"
+        alt=""
+        aria-hidden="true"
         className="pgt-hero-bg-img"
       />
       <div className="pgt-container pgt-hero-grid">
-        <motion.div
-          initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.45 }}
-        >
-          <div className="pgt-pill">
-            <span className="pgt-dot-green" />
-            <span>Precious General Trading FZC</span>
-          </div>
+        <div>
+          <span className="pgt-pill">GCC Hub &bull; Worldwide Trade</span>
           <h1 className="pgt-hero-title">
-            Connecting Markets. <span className="text-emerald-accent">Creating Opportunities.</span>
+            Industrial Recycling &amp;{" "}
+            <span className="text-emerald-accent">Import / Export Trading</span>
           </h1>
           <p className="pgt-hero-copy">
-            Precious General Trading FZC aims to connect businesses, suppliers and markets through
-            professional trading solutions, sourcing opportunities and long-term commercial
-            relationships.
+            Precious General Trading FZC connects suppliers and industrial
+            buyers across the GCC and global markets through commodity trading,
+            recycling recovery, sourcing, general merchandise, and industrial
+            supplies.
           </p>
           <div className="pgt-btn-group">
-            <PageLink className="btn btn-green" page="about">
-              Explore Our Business
+            <PageLink href="/quote" className="btn btn-green">
+              Request Trade Quote <ArrowRight size={17} />
             </PageLink>
-            <PageLink className="btn btn-white" page="quote">
-              Request a Quote
+            <PageLink href="/markets" className="btn btn-white">
+              Markets Served
             </PageLink>
           </div>
-        </motion.div>
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0, scale: 0.96 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.45, delay: 0.1 }}
-          className="pgt-hero-card"
-        >
-          <img
-            src={SITE_IMAGES.heroPort}
-            alt="Global trade shipping containers and commercial supply chain"
-          />
+        <aside className="pgt-hero-card">
+          <div className="pgt-hero-card-body">
+            <h2 className="pgt-hero-card-title">Core Focus Areas</h2>
+            <ul className="pgt-hero-focus-list">
+              <li>
+                <Recycle size={18} className="pgt-hero-icon-green" />
+                <span>Graded Recycling &amp; Material Recovery</span>
+              </li>
+              <li>
+                <Ship size={18} className="pgt-hero-icon-ocean" />
+                <span>Global Import &amp; Export Trading</span>
+              </li>
+
+              <li>
+                <Globe size={18} className="pgt-hero-icon-royal" />
+                <span>GCC Primary Hub &amp; Worldwide Reach</span>
+              </li>
+              <li>
+                <ShieldCheck size={18} className="pgt-hero-icon-green" />
+                <span>Sourcing, Merchandise &amp; Industrial Supply</span>
+              </li>
+            </ul>
+          </div>
           <div className="pgt-hero-card-footer">
-            <div>
-              <div
-                style={{
-                  fontWeight: 700,
-                  color: "#293B91",
-                  fontSize: "0.925rem",
-                }}
-              >
-                Commercial Trade &amp; Sourcing
-              </div>
-              <div style={{ fontSize: "0.78rem", color: "#64748B" }}>
-                Professional B2B procurement &amp; market connections
-              </div>
-            </div>
-            <div className="pgt-brand-dots">
-              <span style={{ background: "#293B91" }} />
-              <span style={{ background: "#279B45" }} />
-              <span style={{ background: "#1670AB" }} />
-              <span style={{ background: "#999999" }} />
+            <span className="pgt-hero-card-meta">
+              UAE &bull; GCC &bull; Global Corridors
+            </span>
+            <div className="pgt-brand-dots" aria-hidden="true">
+              <span />
+              <span />
+              <span />
+              <span />
             </div>
           </div>
-        </motion.div>
+        </aside>
       </div>
     </section>
   );

@@ -1,42 +1,82 @@
-"use client";
-
-import { ArrowRight } from "lucide-react";
-import PageLink from "@/components/common/PageLink/PageLink.jsx";
-import { SITE_IMAGES } from "@/data/images.js";
+import { Globe, MapPin } from "lucide-react";
+import PageLink from "@/components/common/PageLink/PageLink";
+import { GCC_MARKETS, GLOBAL_MARKETS } from "@/data/industries";
 
 export default function MarketsTeaser() {
   return (
-    <section className="pgt-section bg-white">
+    <section className="pgt-section bg-slate">
       <div className="pgt-container">
         <div className="pgt-split-banner">
           <div className="pgt-split-banner-content">
-            <span className="pgt-eyebrow eyebrow-emerald">Markets &amp; Logistics</span>
-            <h2
+            <span className="pgt-eyebrow" style={{ color: "#ffffff" }}>
+              Markets Served Worldwide
+            </span>
+            <h2>Anchored in the GCC - Connected Globally</h2>
+            <p>
+              Operating from the UAE to move cargo across all GCC nations while
+              linking direct container corridors worldwide.
+            </p>
+            <div
               style={{
-                fontSize: "1.85rem",
-                fontWeight: 700,
-                color: "#FFFFFF",
+                display: "flex",
+                flexWrap: "wrap",
+                gap: "0.5rem",
+                marginTop: "0.5rem",
               }}
             >
-              Connecting Businesses Across Borders
-            </h2>
-            <p style={{ color: "#E2E8F0", fontSize: "0.975rem" }}>
-              We see international trade as an opportunity to create connections, strengthen
-              partnerships and support business growth. Specific operating markets, routes and
-              logistics arrangements will be published upon management confirmation.
-            </p>
-            <div>
-              <PageLink className="btn btn-green" page="markets">
-                <span>Explore Markets &amp; Logistics</span>
-                <ArrowRight size={16} />
+              {GCC_MARKETS.map((market) => (
+                <span
+                  key={market}
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "0.35rem",
+                    padding: "0.35rem 0.7rem",
+                    borderRadius: "4px",
+                    background: "#279b45",
+                    color: "#ffffff",
+                    fontSize: "0.78rem",
+                    fontWeight: 700,
+                  }}
+                >
+                  <MapPin size={13} /> {market}
+                </span>
+              ))}
+            </div>
+            <div style={{ marginTop: "1rem" }}>
+              <PageLink href="/markets" className="btn btn-white btn-sm">
+                View All Markets
               </PageLink>
             </div>
           </div>
-          <img
-            src={SITE_IMAGES.marketsFreight}
-            alt="Cargo ship and international freight logistics"
-            loading="lazy"
-          />
+
+          <div
+            className="pgt-split-banner-content"
+            style={{ background: "rgba(255,255,255,0.08)" }}
+          >
+            <h3>International Corridors</h3>
+            <ul
+              style={{
+                listStyle: "none",
+                display: "grid",
+                gap: "0.75rem",
+                marginTop: "0.5rem",
+              }}
+            >
+              {GLOBAL_MARKETS.map((corridor) => (
+                <li
+                  key={corridor}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: "0.5rem",
+                  }}
+                >
+                  <Globe size={16} /> {corridor}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
     </section>

@@ -1,14 +1,19 @@
-/* Hero — High-Contrast Industrial Eco-Trade Showcase */
+/* Hero — Green & Blue Circular Recycling Showcase */
 .pgt-hero {
   position: relative;
   overflow: hidden;
-  background-color: var(--brand-royal);
-  background-image: linear-gradient(
-    125deg,
-    var(--brand-royal) 0%,
-    var(--brand-royal) 58%,
-    var(--brand-ocean) 100%
-  );
+  background-color: var(--eco-deep-teal);
+  background-image:
+    linear-gradient(
+      125deg,
+      rgba(16, 73, 111, 0.86) 0%,
+      rgba(17, 63, 74, 0.84) 52%,
+      rgba(27, 101, 46, 0.78) 100%
+    ),
+    url("/hero-bg-recycling.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
   color: #ffffff;
   border-bottom: 6px solid var(--brand-green);
   padding: 4.5rem 0 5rem;
@@ -20,9 +25,25 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+    linear-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08) 1px, transparent 1px);
   background-size: 48px 48px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Subtle circular economy ring overlay behind hero content */
+.pgt-hero::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 44%;
+  width: 520px;
+  height: 520px;
+  transform: translate(-50%, -50%);
+  border-radius: 9999px;
+  border: 26px solid rgba(39, 155, 69, 0.22);
+  box-shadow: inset 0 0 0 18px rgba(22, 112, 171, 0.22);
   pointer-events: none;
   z-index: 1;
 }
@@ -39,7 +60,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.12;
+  opacity: 0.26;
   mix-blend-mode: luminosity;
   pointer-events: none;
   z-index: 0;
@@ -100,14 +121,14 @@
 
 .text-emerald-accent {
   color: #ffffff;
-  background: linear-gradient(transparent 62%, var(--brand-green) 62%);
+  /* background: linear-gradient(transparent 62%, var(--brand-green) 62%); */
   padding: 0 0.15rem;
 }
 
 .pgt-hero-copy {
   font-size: 1.05rem;
   line-height: 1.65;
-  color: rgba(255, 255, 255, 0.88);
+  color: rgba(255, 255, 255, 0.92);
   max-width: 38rem;
   margin-bottom: 2rem;
   padding-left: 1rem;
@@ -129,11 +150,13 @@
 /* Sharp offset framed hero card */
 .pgt-hero-card {
   position: relative;
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
   overflow: hidden;
   border: 2px solid #ffffff;
+  border-top: 4px solid var(--brand-green);
   box-shadow: 12px 12px 0 var(--brand-green);
-  background: #ffffff;
+  background-color: #ffffff;
+  color: var(--brand-royal);
 }
 
 .pgt-hero-card img {
@@ -149,6 +172,51 @@
   }
 }
 
+.pgt-hero-card-body {
+  padding: 1.75rem;
+  background-color: #ffffff;
+  color: var(--brand-royal);
+}
+
+.pgt-hero-card-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--brand-royal);
+}
+
+.pgt-hero-focus-list {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.pgt-hero-focus-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--brand-royal);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.pgt-hero-icon-ocean {
+  color: var(--brand-ocean);
+  flex-shrink: 0;
+}
+
+.pgt-hero-icon-green {
+  color: var(--brand-green);
+  flex-shrink: 0;
+}
+
+.pgt-hero-icon-royal {
+  color: var(--brand-royal);
+  flex-shrink: 0;
+}
+
 .pgt-hero-card-footer {
   padding: 1.15rem 1.35rem;
   display: flex;
@@ -158,6 +226,12 @@
   background-color: #ffffff;
   border-top: 2px solid var(--brand-royal);
   color: var(--brand-royal);
+  font-weight: 600;
+}
+
+.pgt-hero-card-meta {
+  color: var(--brand-slate-gray);
+  font-size: 0.82rem;
   font-weight: 600;
 }
 
@@ -184,4 +258,13 @@
 }
 .pgt-brand-dots span:nth-child(4) {
   background: var(--brand-slate-gray);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pgt-hero-bg-img {
+    mix-blend-mode: normal;
+  }
+  .pgt-hero::after {
+    display: none;
+  }
 }

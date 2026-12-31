@@ -1,3 +1,12 @@
+export const GCC_MARKETS = ["United Arab Emirates", "Saudi Arabia", "GCC"];
+
+export const GLOBAL_MARKETS = [
+  "South Asia",
+  "East & Southeast Asia",
+  "East & North Africa",
+  "European Reprocessors",
+];
+
 export const INDUSTRIES = [
   {
     id: "manufacturing",
@@ -8,7 +17,11 @@ export const INDUSTRIES = [
       "Supporting production and assembly operations with structured sourcing and commercial supply coordination.",
     requirements:
       "Consistent input specifications, dependable supplier communication, and scheduled replenishment planning.",
-    relevantCategories: ["Industrial Supplies", "Sourcing Solutions", "Import & Export"],
+    relevantCategories: [
+      "Industrial Supplies",
+      "Sourcing Solutions",
+      "Import & Export",
+    ],
     support:
       "Reviewing technical specifications, identifying suitable supply sources, and coordinating commercial delivery schedules.",
   },
@@ -61,7 +74,8 @@ export const INDUSTRIES = [
     requirements:
       "Dependable supply continuity, clear product standards, and responsive enquiry handling.",
     relevantCategories: ["Industrial Supplies", "General Merchandise"],
-    support: "Consolidating recurring supply enquiries and coordinating with approved vendors.",
+    support:
+      "Consolidating recurring supply enquiries and coordinating with approved vendors.",
   },
   {
     id: "hospitality",

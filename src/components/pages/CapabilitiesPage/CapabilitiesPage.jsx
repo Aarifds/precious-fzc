@@ -13,10 +13,13 @@ export default function CapabilitiesPage() {
             <span className="pgt-eyebrow eyebrow-emerald">
               Conditional Blueprint Page &bull; Operations
             </span>
-            <h1 className="pgt-hero-title">Capabilities That Support Business Requirements</h1>
+            <h1 className="pgt-hero-title">
+              Capabilities That Support Business Requirements
+            </h1>
             <p className="pgt-hero-copy">
-              Explore the areas in which Precious General Trading FZC is equipped and authorised to
-              support customers. The final content will reflect confirmed company operations.
+              Explore the areas in which Precious General Trading FZC is
+              equipped and authorised to support customers. The final content
+              will reflect confirmed company operations.
             </p>
           </div>
           <div className="pgt-hero-card">
@@ -73,9 +76,6 @@ export default function CapabilitiesPage() {
                   border: "1px solid #E2E8F0",
                 }}
               >
-                <span className="pgt-mono" style={{ color: "#1670AB", fontWeight: 700 }}>
-                  0{idx + 1}
-                </span>
                 <h3 className="pgt-card-title" style={{ marginTop: "0.35rem" }}>
                   {mod.title}
                 </h3>
@@ -123,29 +123,6 @@ export default function CapabilitiesPage() {
               </div>
             ))}
           </div>
-
-          <div
-            className="pgt-card-body"
-            style={{
-              background: "#FFFFFF",
-              borderRadius: "0.75rem",
-              border: "1px solid #E2E8F0",
-              display: "flex",
-              alignItems: "flex-start",
-              gap: "1rem",
-            }}
-          >
-            <div className="pgt-icon-box" style={{ backgroundColor: "#293B91", flexShrink: 0 }}>
-              <ShieldCheck size={20} />
-            </div>
-            <div>
-              <h3 className="pgt-card-title">Licences, Certifications &amp; Verification</h3>
-              <p className="pgt-card-text">
-                Approved licences, certifications, facilities, equipment, team expertise or
-                documented case studies will be displayed here only where verified and current.
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -153,8 +130,8 @@ export default function CapabilitiesPage() {
         <div className="pgt-container" style={{ maxWidth: "44rem" }}>
           <h2 className="pgt-h2">Tell Us What You Need</h2>
           <p className="pgt-lead" style={{ margin: "0 auto 1.5rem" }}>
-            Share your requirement and our team can advise whether it falls within our confirmed
-            capabilities.
+            Share your requirement and our team can advise whether it falls
+            within our confirmed capabilities.
           </p>
           <PageLink className="btn btn-royal" page="quote">
             Submit an Enquiry

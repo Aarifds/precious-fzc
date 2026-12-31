@@ -6,7 +6,9 @@ import PageLink from "@/components/common/PageLink/PageLink.jsx";
 
 export default function ContactPage({ initialSubject = "General Enquiry" }) {
   const selectedInitialSubject = initialSubject;
-  const [contactRoute, setContactRoute] = useState(selectedInitialSubject || "General Enquiry");
+  const [contactRoute, setContactRoute] = useState(
+    selectedInitialSubject || "General Enquiry",
+  );
   const [contactSubmitted, setContactSubmitted] = useState(false);
   const [contactErrors, setContactErrors] = useState({});
   const [contactValues, setContactValues] = useState({
@@ -27,8 +29,10 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
       errs.email = "Please enter a valid email address.";
     }
     if (!contactValues.subject.trim()) errs.subject = "Please enter a subject.";
-    if (!contactValues.message.trim()) errs.message = "Please enter your message.";
-    if (!contactValues.consent) errs.consent = "Please accept the privacy notice to submit.";
+    if (!contactValues.message.trim())
+      errs.message = "Please enter your message.";
+    if (!contactValues.consent)
+      errs.consent = "Please accept the privacy notice to submit.";
 
     setContactErrors(errs);
     if (Object.keys(errs).length === 0) {
@@ -39,12 +43,15 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
   return (
     <>
       <section className="pgt-hero">
-        <div className="pgt-container" style={{ position: "relative", zIndex: 2 }}>
+        <div
+          className="pgt-container"
+          style={{ position: "relative", zIndex: 2 }}
+        >
           <span className="pgt-eyebrow eyebrow-emerald">Contact Us</span>
           <h1 className="pgt-hero-title">Let’s Start a Conversation</h1>
           <p className="pgt-hero-copy">
-            Have a question, business proposal or product requirement? Contact Precious General
-            Trading FZC and tell us how we can assist.
+            Have a question, business proposal or product requirement? Contact
+            Precious General Trading FZC and tell us how we can assist.
           </p>
         </div>
       </section>
@@ -68,7 +75,8 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                 marginBottom: "1.25rem",
               }}
             >
-              Select an enquiry route below so your message reaches the appropriate team inbox.
+              Select an enquiry route below so your message reaches the
+              appropriate team inbox.
             </p>
 
             {/* Enquiry Routing
@@ -129,9 +137,15 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                 }}
               >
                 <option value="General Enquiry">General Enquiry</option>
-                <option value="Product/Sourcing Enquiry">Product/Sourcing Enquiry</option>
-                <option value="Supplier Partnership">Supplier Partnership</option>
-                <option value="Other Business Proposal">Other Business Proposal</option>
+                <option value="Product/Sourcing Enquiry">
+                  Product/Sourcing Enquiry
+                </option>
+                <option value="Supplier Partnership">
+                  Supplier Partnership
+                </option>
+                <option value="Other Business Proposal">
+                  Other Business Proposal
+                </option>
               </select>
             </div>
 
@@ -139,9 +153,9 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
               <div className="pgt-success-box">
                 <h3 style={{ color: "#293B91" }}>Message Received</h3>
                 <p style={{ fontSize: "0.875rem", color: "#334155" }}>
-                  Thank you for contacting Precious General Trading FZC. Your enquiry has been
-                  routed under <strong>{contactRoute}</strong> and our team will respond using the
-                  details provided.
+                  Thank you for contacting Precious General Trading FZC. Your
+                  enquiry has been routed under <strong>{contactRoute}</strong>{" "}
+                  and our team will respond using the details provided.
                 </p>
               </div>
             ) : (
@@ -173,7 +187,9 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                       }
                     />
                     {contactErrors.name && (
-                      <span className="pgt-error-msg">{contactErrors.name}</span>
+                      <span className="pgt-error-msg">
+                        {contactErrors.name}
+                      </span>
                     )}
                   </div>
 
@@ -195,7 +211,9 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                       }
                     />
                     {contactErrors.email && (
-                      <span className="pgt-error-msg">{contactErrors.email}</span>
+                      <span className="pgt-error-msg">
+                        {contactErrors.email}
+                      </span>
                     )}
                   </div>
 
@@ -255,7 +273,9 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                     }
                   />
                   {contactErrors.subject && (
-                    <span className="pgt-error-msg">{contactErrors.subject}</span>
+                    <span className="pgt-error-msg">
+                      {contactErrors.subject}
+                    </span>
                   )}
                 </div>
 
@@ -277,7 +297,9 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                     }
                   />
                   {contactErrors.message && (
-                    <span className="pgt-error-msg">{contactErrors.message}</span>
+                    <span className="pgt-error-msg">
+                      {contactErrors.message}
+                    </span>
                   )}
                 </div>
 
@@ -304,8 +326,9 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                       style={{ marginTop: "0.2rem" }}
                     />
                     <span>
-                      I consent to Precious General Trading FZC processing my contact details to
-                      respond to this message in line with the{" "}
+                      I consent to Precious General Trading FZC processing my
+                      contact details to respond to this message in line with
+                      the{" "}
                       <PageLink
                         type="button"
                         page="privacy"
@@ -321,7 +344,9 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                     </span>
                   </label>
                   {contactErrors.consent && (
-                    <span className="pgt-error-msg">{contactErrors.consent}</span>
+                    <span className="pgt-error-msg">
+                      {contactErrors.consent}
+                    </span>
                   )}
                 </div>
 
@@ -359,7 +384,8 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                   marginBottom: "1rem",
                 }}
               >
-                Only verified details approved by management will be published below.
+                Only verified details approved by management will be published
+                below.
               </p>
               <div
                 style={{
@@ -380,7 +406,13 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                   },
                   {
                     label: "Business Hours",
-                    val: "[Approved Working Hours]",
+                    val: (
+                      <>
+                        Mon – Fri: 09:00 – 17:00
+                        <br />
+                        Sat: 09:00 – 13:00
+                      </>
+                    ),
                   },
                 ].map((item) => (
                   <div key={item.label} className="pgt-placeholder-light">
@@ -424,10 +456,14 @@ export default function ContactPage({ initialSubject = "General Enquiry" }) {
                   color: "#475569",
                 }}
               >
-                <MapPin size={26} color="#1670AB" style={{ margin: "0 auto 0.5rem" }} />
+                <MapPin
+                  size={26}
+                  color="#1670AB"
+                  style={{ margin: "0 auto 0.5rem" }}
+                />
                 <p>
-                  Interactive map embed will be enabled once the public office location is confirmed
-                  and approved for display.
+                  Interactive map embed will be enabled once the public office
+                  location is confirmed and approved for display.
                 </p>
               </div>
             </div>

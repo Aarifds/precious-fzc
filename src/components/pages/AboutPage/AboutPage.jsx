@@ -8,16 +8,20 @@ export default function AboutPage() {
   return (
     <>
       <section className="pgt-hero">
-        <div className="pgt-container" style={{ position: "relative", zIndex: 2 }}>
+        <div
+          className="pgt-container"
+          style={{ position: "relative", zIndex: 2 }}
+        >
           <span className="pgt-eyebrow eyebrow-emerald">About the Company</span>
           <h1 className="pgt-hero-title">
             Building Connections.{" "}
             <span className="text-emerald-accent">Creating Possibilities.</span>
           </h1>
           <p className="pgt-hero-copy">
-            Precious General Trading FZC is built around the belief that strong business
-            relationships create lasting opportunities. We aim to connect businesses, suppliers and
-            markets through professional service and a commitment to long-term partnerships.
+            Precious General Trading FZC is built around the belief that strong
+            business relationships create lasting opportunities. We aim to
+            connect businesses, suppliers and markets through professional
+            service and a commitment to long-term partnerships.
           </p>
         </div>
       </section>
@@ -28,9 +32,10 @@ export default function AboutPage() {
             <span className="pgt-eyebrow eyebrow-ocean">Company Overview</span>
             <h2 className="pgt-h2">Who We Are</h2>
             <p className="pgt-lead">
-              Precious General Trading FZC is a business-oriented trading company focused on
-              connecting commercial opportunities with market requirements. We seek to build
-              relationships through professionalism, transparency and a customer-focused approach.
+              Precious General Trading FZC is a business-oriented trading
+              company focused on connecting commercial opportunities with market
+              requirements. We seek to build relationships through
+              professionalism, transparency and a customer-focused approach.
             </p>
           </div>
           <div className="pgt-card">
@@ -49,8 +54,14 @@ export default function AboutPage() {
 
       <section className="pgt-section bg-slate">
         <div className="pgt-container grid-2">
-          <div className="pgt-card pgt-card-body" style={{ borderTop: "4px solid #293B91" }}>
-            <div className="pgt-icon-box" style={{ backgroundColor: "#293B91" }}>
+          <div
+            className="pgt-card pgt-card-body"
+            style={{ borderTop: "4px solid #293B91" }}
+          >
+            <div
+              className="pgt-icon-box"
+              style={{ backgroundColor: "#293B91" }}
+            >
               <Eye size={20} />
             </div>
             <span className="pgt-eyebrow eyebrow-ocean">Our Vision</span>
@@ -58,14 +69,20 @@ export default function AboutPage() {
               A Vision Beyond Boundaries
             </h2>
             <p className="pgt-card-text">
-              To become a respected and trusted name in trading by building sustainable business
-              relationships, exploring new opportunities and connecting markets through integrity
-              and professional service.
+              To become a respected and trusted name in trading by building
+              sustainable business relationships, exploring new opportunities
+              and connecting markets through integrity and professional service.
             </p>
           </div>
 
-          <div className="pgt-card pgt-card-body" style={{ borderTop: "4px solid #279B45" }}>
-            <div className="pgt-icon-box" style={{ backgroundColor: "#279B45" }}>
+          <div
+            className="pgt-card pgt-card-body"
+            style={{ borderTop: "4px solid #279B45" }}
+          >
+            <div
+              className="pgt-icon-box"
+              style={{ backgroundColor: "#279B45" }}
+            >
               <Zap size={20} />
             </div>
             <span className="pgt-eyebrow eyebrow-green">Our Mission</span>
@@ -73,9 +90,10 @@ export default function AboutPage() {
               Turning Business Opportunities into Lasting Value
             </h2>
             <p className="pgt-card-text">
-              Our mission is to understand customer requirements, explore suitable trading and
-              sourcing opportunities, and develop dependable relationships with customers, suppliers
-              and business partners.
+              Our mission is to understand customer requirements, explore
+              suitable trading and sourcing opportunities, and develop
+              dependable relationships with customers, suppliers and business
+              partners.
             </p>
           </div>
         </div>
@@ -140,18 +158,6 @@ export default function AboutPage() {
                   <h3 className="pgt-card-title" style={{ marginBottom: 0 }}>
                     {val.title}
                   </h3>
-                  <span
-                    style={{
-                      fontSize: "0.72rem",
-                      fontWeight: 700,
-                      color: "#FFFFFF",
-                      backgroundColor: val.color,
-                      padding: "0.15rem 0.5rem",
-                      borderRadius: "0.3rem",
-                    }}
-                  >
-                    0{i + 1}
-                  </span>
                 </div>
                 <p className="pgt-card-text">{val.desc}</p>
               </div>
@@ -163,20 +169,23 @@ export default function AboutPage() {
       <section className="pgt-section bg-slate">
         <div className="pgt-container grid-2">
           <div>
-            <span className="pgt-eyebrow eyebrow-ocean">Business Philosophy</span>
+            <span className="pgt-eyebrow eyebrow-ocean">
+              Business Philosophy
+            </span>
             <h2 className="pgt-h2">Business Is Built on Relationships</h2>
             <p className="pgt-card-text" style={{ fontSize: "0.975rem" }}>
-              We believe successful trading goes beyond individual transactions. It requires
-              understanding, communication, reliability and a shared commitment to business goals.
-              We value each relationship and aim to create mutual, long-term value.
+              We believe successful trading goes beyond individual transactions.
+              It requires understanding, communication, reliability and a shared
+              commitment to business goals. We value each relationship and aim
+              to create mutual, long-term value.
             </p>
           </div>
           <div>
             <span className="pgt-eyebrow eyebrow-green">Our Commitment</span>
             <h2 className="pgt-h2">Committed to Delivering Value</h2>
             <p className="pgt-card-text" style={{ fontSize: "0.975rem" }}>
-              We aim to respond professionally, communicate clearly, understand requirements and
-              continuously improve the way we work.
+              We aim to respond professionally, communicate clearly, understand
+              requirements and continuously improve the way we work.
             </p>
           </div>
         </div>
@@ -201,8 +210,8 @@ export default function AboutPage() {
             Let’s Build Something Valuable Together.
           </h2>
           <p style={{ color: "#E2E8F0", marginBottom: "1.75rem" }}>
-            If you are exploring a trading opportunity or looking for a business connection, we
-            welcome your enquiry.
+            If you are exploring a trading opportunity or looking for a business
+            connection, we welcome your enquiry.
           </p>
           <div className="pgt-btn-group" style={{ justifyContent: "center" }}>
             <PageLink className="btn btn-green" page="categories">

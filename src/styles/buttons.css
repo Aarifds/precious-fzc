@@ -1,4 +1,5 @@
 .btn {
+  position: relative;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -12,6 +13,7 @@
   border: 2px solid transparent;
   transition: all 0.18s ease;
   text-decoration: none;
+  white-space: nowrap;
 }
 
 .btn-sm {
@@ -25,9 +27,11 @@
   border-color: var(--brand-royal);
 }
 
-.btn-royal:hover {
+.btn-royal:hover,
+.btn-royal:focus-visible {
   background-color: var(--brand-ocean);
   border-color: var(--brand-ocean);
+  color: #ffffff;
   transform: translateY(-2px);
 }
 
@@ -38,7 +42,8 @@
   box-shadow: 4px 4px 0 rgba(41, 59, 145, 0.25);
 }
 
-.btn-green:hover {
+.btn-green:hover,
+.btn-green:focus-visible {
   background-color: #ffffff;
   color: var(--brand-green);
   border-color: var(--brand-green);
@@ -52,7 +57,8 @@
   border-color: #ffffff;
 }
 
-.btn-white:hover {
+.btn-white:hover,
+.btn-white:focus-visible {
   background-color: transparent;
   color: #ffffff;
   border-color: #ffffff;
@@ -64,7 +70,8 @@
   border-color: var(--brand-royal);
 }
 
-.btn-outline-royal:hover {
+.btn-outline-royal:hover,
+.btn-outline-royal:focus-visible {
   background-color: var(--brand-royal);
   color: #ffffff;
 }
@@ -75,7 +82,8 @@
   border-color: var(--brand-ocean);
 }
 
-.btn-outline-ocean:hover {
+.btn-outline-ocean:hover,
+.btn-outline-ocean:focus-visible {
   background-color: var(--brand-ocean);
   color: #ffffff;
 }
