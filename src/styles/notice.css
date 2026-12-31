@@ -1,13 +1,29 @@
-/* Notice Banner */
+/* Notice Banner — Strict 4-Color Palette */
 .pgt-notice-banner {
   border-radius: var(--radius-md);
   background-color: rgba(22, 112, 171, 0.08);
-  border: 1px solid rgba(22, 112, 171, 0.3);
+  border: 1px solid rgba(22, 112, 171, 0.35);
+  border-left: 4px solid var(--brand-ocean);
   padding: 1.125rem 1.25rem;
   display: flex;
   align-items: flex-start;
   gap: 0.875rem;
   font-size: 0.875rem;
-  color: var(--text-main);
+  line-height: 1.55;
+  color: var(--brand-royal);
   margin-bottom: 2rem;
+}
+
+/* Recycling / Compliance / Sustainability Notice Variant */
+.pgt-notice-banner--green {
+  background-color: rgba(39, 155, 69, 0.08);
+  border-color: rgba(39, 155, 69, 0.4);
+  border-left-color: var(--brand-green);
+}
+
+/* Neutral / General Info Notice Variant */
+.pgt-notice-banner--neutral {
+  background-color: rgba(153, 153, 153, 0.08);
+  border-color: var(--border-color);
+  border-left-color: var(--brand-slate-gray);
 }

@@ -1,4 +1,4 @@
-/* Grids (Mobile-first 1 col -> Tablet 2 col -> Desktop 3/4 col) */
+/* Grids (Mobile-first 1 col -> Tablet 2 col -> Desktop 3/4/5/6 col) */
 .grid-2 {
   display: grid;
   grid-template-columns: 1fr;

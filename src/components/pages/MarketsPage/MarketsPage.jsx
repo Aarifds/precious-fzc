@@ -14,9 +14,10 @@ export default function MarketsPage() {
             </span>
             <h1 className="pgt-hero-title">Connecting Markets Through Trade</h1>
             <p className="pgt-hero-copy">
-              Explore the markets and logistics support relevant to Precious General Trading FZC.
-              The information on this page will be published after the company confirms its
-              operating markets and service arrangements.
+              Explore the markets and logistics support relevant to Precious
+              General Trading FZC. The information on this page will be
+              published after the company confirms its operating markets and
+              service arrangements.
             </p>
           </div>
           <div className="pgt-hero-card">
@@ -44,26 +45,11 @@ export default function MarketsPage() {
               Markets Served
             </h2>
             <p className="pgt-card-text" style={{ marginBottom: "1rem" }}>
-              Precious General Trading FZC will list only countries or regions where the company is
-              authorised and actively able to conduct business, clearly distinguishing between
-              established markets, sourcing origins and target markets.
+              Precious General Trading FZC will list only countries or regions
+              where the company is authorised and actively able to conduct
+              business, clearly distinguishing between established markets,
+              sourcing origins and target markets.
             </p>
-            <div
-              style={{
-                background: "#FFFFFF",
-                border: "1px dashed #999999",
-                borderRadius: "0.625rem",
-                padding: "1rem",
-                fontSize: "0.82rem",
-              }}
-            >
-              <strong style={{ color: "#293B91", display: "block" }}>
-                Pending Management Confirmation:
-              </strong>
-              <span className="pgt-mono">
-                [Approved Operating Markets, Sourcing Origins &amp; Authorised Jurisdictions]
-              </span>
-            </div>
           </div>
 
           <div
@@ -80,10 +66,12 @@ export default function MarketsPage() {
               Logistics Approach
             </h2>
             <p className="pgt-card-text" style={{ marginBottom: "1rem" }}>
-              Our operational role centres on coordinating with authorised freight partners,
-              preparing shipment documentation, supporting delivery planning and facilitating
-              customs coordination as approved. Precious General Trading FZC coordinates transport
-              through third-party logistics partners rather than claiming owned transport fleets.
+              Our operational role centres on coordinating with authorised
+              freight partners, preparing shipment documentation, supporting
+              delivery planning and facilitating customs coordination as
+              approved. Precious General Trading FZC coordinates transport
+              through third-party logistics partners rather than claiming owned
+              transport fleets.
             </p>
             <ul
               style={{
@@ -123,7 +111,9 @@ export default function MarketsPage() {
                 }}
               >
                 <span className="pgt-dot-green" />
-                <span>Delivery timeline planning &amp; status communication</span>
+                <span>
+                  Delivery timeline planning &amp; status communication
+                </span>
               </li>
             </ul>
           </div>
@@ -134,8 +124,9 @@ export default function MarketsPage() {
         <div className="pgt-container">
           <h2 className="pgt-h2">Trade &amp; Delivery Information Needed</h2>
           <p className="pgt-lead" style={{ marginBottom: "1.5rem" }}>
-            To assess a cross-border or domestic shipment requirement accurately, please share the
-            following details when submitting an enquiry:
+            To assess a cross-border or domestic shipment requirement
+            accurately, please share the following details when submitting an
+            enquiry:
           </p>
           <div className="grid-6">
             {[
@@ -164,9 +155,12 @@ export default function MarketsPage() {
 
       <section className="pgt-section bg-white" style={{ textAlign: "center" }}>
         <div className="pgt-container" style={{ maxWidth: "44rem" }}>
-          <h2 className="pgt-h2">Discuss Your Market or Delivery Requirement</h2>
+          <h2 className="pgt-h2">
+            Discuss Your Market or Delivery Requirement
+          </h2>
           <p className="pgt-lead" style={{ margin: "0 auto 1.5rem" }}>
-            Share the origin, destination and product details so the team can assess the enquiry.
+            Share the origin, destination and product details so the team can
+            assess the enquiry.
           </p>
           <PageLink className="btn btn-royal" page="quote">
             Request a Trade Assessment

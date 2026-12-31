@@ -9,39 +9,30 @@ export default function CategoriesPage() {
   return (
     <>
       <section className="pgt-hero">
-        <div className="pgt-container" style={{ position: "relative", zIndex: 2 }}>
+        <div
+          className="pgt-container"
+          style={{ position: "relative", zIndex: 2 }}
+        >
           <span className="pgt-eyebrow eyebrow-emerald">Trading Portfolio</span>
           <h1 className="pgt-hero-title">Explore Our Trading Categories</h1>
           <p className="pgt-hero-copy">
-            Browse our trading portfolio and discover areas where we may be able to support your
-            business requirements. Contact our team if you need information about a specific product
-            or category.
+            Browse our trading portfolio and discover areas where we may be able
+            to support your business requirements. Contact our team if you need
+            information about a specific product or category.
           </p>
         </div>
       </section>
 
       <section className="pgt-section bg-slate">
         <div className="pgt-container">
-          <div className="pgt-notice-banner">
-            <Info size={20} color="#1670AB" style={{ flexShrink: 0, marginTop: 2 }} />
-            <div>
-              <strong style={{ color: "#293B91", display: "block" }}>
-                Portfolio Confirmation Notice
-              </strong>
-              <span style={{ color: "#334155" }}>
-                The categories shown below are temporary placeholders subject to Precious General
-                Trading FZC’s confirmed trading portfolio and management approval. Unverified
-                brands, stock levels, certifications or delivery guarantees are intentionally
-                excluded.
-              </span>
-            </div>
-          </div>
-
           <div className="grid-2">
             {CATEGORIES.map((cat) => (
               <article key={cat.id} className="pgt-card">
                 <div>
-                  <div className="pgt-card-img-wrap" style={{ height: "14rem" }}>
+                  <div
+                    className="pgt-card-img-wrap"
+                    style={{ height: "14rem" }}
+                  >
                     <img src={cat.image} alt={cat.imageAlt} loading="lazy" />
                     <span className="pgt-badge-float">{cat.badge}</span>
                   </div>
@@ -54,20 +45,17 @@ export default function CategoriesPage() {
                         marginBottom: "0.875rem",
                       }}
                     >
-                      <div
-                        className="pgt-icon-box"
-                        style={{
-                          backgroundColor: cat.accentColor,
-                          marginBottom: 0,
-                        }}
+                      <h2
+                        className="pgt-card-title"
+                        style={{ marginBottom: 0 }}
                       >
-                        <CategoryIcon type={cat.iconType} />
-                      </div>
-                      <h2 className="pgt-card-title" style={{ marginBottom: 0 }}>
                         {cat.name}
                       </h2>
                     </div>
-                    <p className="pgt-card-text" style={{ marginBottom: "1rem" }}>
+                    <p
+                      className="pgt-card-text"
+                      style={{ marginBottom: "1rem" }}
+                    >
                       {cat.overview}
                     </p>
                     <ul
@@ -80,7 +68,7 @@ export default function CategoriesPage() {
                         color: "#334155",
                       }}
                     >
-                      {cat.scopeItems.slice(0, 3).map((item) => (
+                      {(cat.specs ?? []).slice(0, 3).map((item) => (
                         <li
                           key={item}
                           style={{
@@ -89,7 +77,10 @@ export default function CategoriesPage() {
                             gap: "0.5rem",
                           }}
                         >
-                          <span className="pgt-dot-green" style={{ marginTop: "0.45rem" }} />
+                          <span
+                            className="pgt-dot-green"
+                            style={{ marginTop: "0.45rem" }}
+                          />
                           <span>{item}</span>
                         </li>
                       ))}
@@ -127,8 +118,8 @@ export default function CategoriesPage() {
         <div className="pgt-container" style={{ maxWidth: "46rem" }}>
           <h2 className="pgt-h2">Looking for Something Specific?</h2>
           <p className="pgt-lead" style={{ margin: "0 auto 1.5rem" }}>
-            Share your product specifications, quantity and destination. Our team can review the
-            requirement and respond with the next steps.
+            Share your product specifications, quantity and destination. Our
+            team can review the requirement and respond with the next steps.
           </p>
           <PageLink className="btn btn-royal" page="quote">
             Request a Quote

@@ -7,20 +7,27 @@ import { INDUSTRIES } from "@/data/industries.js";
 
 export default function IndustriesPage() {
   const [selectedIndustryId, setSelectedIndustryId] = useState("manufacturing");
-  const selectedIndustry = INDUSTRIES.find((i) => i.id === selectedIndustryId) || INDUSTRIES[0];
+  const selectedIndustry =
+    INDUSTRIES.find((i) => i.id === selectedIndustryId) || INDUSTRIES[0];
 
   return (
     <>
       <section className="pgt-hero">
-        <div className="pgt-container" style={{ position: "relative", zIndex: 2 }}>
+        <div
+          className="pgt-container"
+          style={{ position: "relative", zIndex: 2 }}
+        >
           <span className="pgt-eyebrow eyebrow-emerald">
             Conditional Blueprint Page &bull; Sectors
           </span>
-          <h1 className="pgt-hero-title">Supporting Businesses Across Industries</h1>
+          <h1 className="pgt-hero-title">
+            Supporting Businesses Across Industries
+          </h1>
           <p className="pgt-hero-copy">
-            We aim to understand the distinct requirements of different business sectors and explore
-            relevant trading solutions. The industries displayed here will be based on the company’s
-            confirmed customer and product portfolio.
+            We aim to understand the distinct requirements of different business
+            sectors and explore relevant trading solutions. The industries
+            displayed here will be based on the company’s confirmed customer and
+            product portfolio.
           </p>
         </div>
       </section>
@@ -28,11 +35,18 @@ export default function IndustriesPage() {
       <section className="pgt-section bg-slate">
         <div className="pgt-container">
           <div className="pgt-notice-banner">
-            <Info size={20} color="#1670AB" style={{ flexShrink: 0, marginTop: 2 }} />
+            <Info
+              size={20}
+              color="#1670AB"
+              style={{ flexShrink: 0, marginTop: 2 }}
+            />
             <div>
-              <strong style={{ color: "#293B91" }}>Management Review Note:</strong> The sectors
-              below represent potential examples for management consideration only. Any sector not
-              supported by confirmed company activity will be removed before launch.
+              <strong style={{ color: "#293B91" }}>
+                Management Review Note:
+              </strong>{" "}
+              The sectors below represent potential examples for management
+              consideration only. Any sector not supported by confirmed company
+              activity will be removed before launch.
             </div>
           </div>
 
@@ -51,7 +65,10 @@ export default function IndustriesPage() {
                     borderColor: active ? "#293B91" : "#E2E8F0",
                   }}
                 >
-                  <div className="pgt-card-img-wrap" style={{ height: "10rem" }}>
+                  <div
+                    className="pgt-card-img-wrap"
+                    style={{ height: "10rem" }}
+                  >
                     <img src={ind.image} alt={ind.name} loading="lazy" />
                   </div>
                   <div className="pgt-card-body">
@@ -103,8 +120,12 @@ export default function IndustriesPage() {
               }}
             >
               <div>
-                <span className="pgt-eyebrow eyebrow-green">Industry Detail Template</span>
-                <h3 style={{ fontSize: "1.5rem", color: "#293B91" }}>{selectedIndustry.name}</h3>
+                <span className="pgt-eyebrow eyebrow-green">
+                  Industry Detail Template
+                </span>
+                <h3 style={{ fontSize: "1.5rem", color: "#293B91" }}>
+                  {selectedIndustry.name}
+                </h3>
               </div>
               <PageLink className="btn btn-royal btn-sm" page="quote">
                 Enquire for {selectedIndustry.name}
@@ -113,7 +134,9 @@ export default function IndustriesPage() {
 
             <div className="grid-3">
               <div className="pgt-placeholder-light">
-                <h4 style={{ color: "#293B91", marginBottom: "0.4rem" }}>Typical Requirements</h4>
+                <h4 style={{ color: "#293B91", marginBottom: "0.4rem" }}>
+                  Typical Requirements
+                </h4>
                 <p style={{ fontSize: "0.85rem", color: "#475569" }}>
                   {selectedIndustry.requirements}
                 </p>
@@ -148,8 +171,12 @@ export default function IndustriesPage() {
                 </div>
               </div>
               <div className="pgt-placeholder-light">
-                <h4 style={{ color: "#293B91", marginBottom: "0.4rem" }}>How We May Support</h4>
-                <p style={{ fontSize: "0.85rem", color: "#475569" }}>{selectedIndustry.support}</p>
+                <h4 style={{ color: "#293B91", marginBottom: "0.4rem" }}>
+                  How We May Support
+                </h4>
+                <p style={{ fontSize: "0.85rem", color: "#475569" }}>
+                  {selectedIndustry.support}
+                </p>
               </div>
             </div>
           </div>
@@ -158,10 +185,12 @@ export default function IndustriesPage() {
 
       <section className="pgt-section bg-white" style={{ textAlign: "center" }}>
         <div className="pgt-container" style={{ maxWidth: "44rem" }}>
-          <h2 className="pgt-h2">Do You Have a Requirement for Your Industry?</h2>
+          <h2 className="pgt-h2">
+            Do You Have a Requirement for Your Industry?
+          </h2>
           <p className="pgt-lead" style={{ margin: "0 auto 1.5rem" }}>
-            Contact our team to discuss your sector requirements and explore relevant trading
-            options.
+            Contact our team to discuss your sector requirements and explore
+            relevant trading options.
           </p>
           <PageLink className="btn btn-royal" page="contact">
             Contact Our Team

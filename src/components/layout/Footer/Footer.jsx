@@ -1,154 +1,129 @@
-"use client";
-
-import { MapPin, Mail, Phone, Clock } from "lucide-react";
-import PageLink from "@/components/common/PageLink/PageLink.jsx";
-import CompanyLogo from "@/components/common/CompanyLogo/CompanyLogo.jsx";
-import { CATEGORIES } from "@/data/categories.js";
+import Link from "next/link";
+import { ArrowUpRight, MapPin, Mail, Phone, Clock } from "lucide-react";
 
 export default function Footer() {
   return (
     <footer className="pgt-footer">
-      <div className="pgt-color-strip">
-        <div style={{ background: "#293B91" }} />
-        <div style={{ background: "#279B45" }} />
-        <div style={{ background: "#1670AB" }} />
-        <div style={{ background: "#999999" }} />
-      </div>
-
-      <div className="pgt-container pgt-footer-grid">
-        <div>
-          <div className="pgt-footer-logo-box">
-            <CompanyLogo />
-          </div>
-          <p
-            style={{
-              fontSize: "0.875rem",
-              marginBottom: "1rem",
-              maxWidth: "22rem",
-            }}
-          >
-            Connecting businesses, suppliers and markets through professional
-            trading solutions, sourcing opportunities and long-term commercial
-            relationships.
-          </p>
-          <span
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.4rem",
-              fontSize: "0.72rem",
-              color: "#6EE7B7",
-              background: "rgba(255,255,255,0.06)",
-              border: "1px solid rgba(255,255,255,0.12)",
-              padding: "0.35rem 0.65rem",
-              borderRadius: "0.4rem",
-            }}
-          >
-            <span className="pgt-dot-green" />
-            <span>
-              [Approved Company Summary &amp; Licence Details Pending]
+      {/* Top Modern Call-to-Action Strip */}
+      <div className="pgt-container">
+        {/* <div className="pgt-footer-cta">
+          <div>
+            <span className="pgt-footer-cta-label">
+              Global Trade &amp; Recovery
             </span>
-          </span>
-        </div>
+            <h2 className="pgt-footer-cta-title">
+              Ready to source or export with Precious General Trading?
+            </h2>
+          </div>
+          <Link href="/quote" className="pgt-footer-cta-btn">
+            Request a Quote <ArrowUpRight size={18} strokeWidth={2.25} />
+          </Link>
+        </div> */}
 
-        <div>
-          <h3 className="pgt-footer-h3">Navigation</h3>
-          <ul className="pgt-footer-list">
-            <li>
-              <PageLink page="home">Home</PageLink>
-            </li>
-            <li>
-              <PageLink page="about">About the Company</PageLink>
-            </li>
-            <li>
-              <PageLink page="categories">Trading Categories</PageLink>
-            </li>
-            <li>
-              <PageLink page="quote">Request a Quote</PageLink>
-            </li>
-            <li>
-              <PageLink page="contact">Contact</PageLink>
-            </li>
-          </ul>
-        </div>
+        {/* Main Modern Asymmetric Grid */}
+        <div className="pgt-footer-grid">
+          {/* Brand Column (no white sticker box needed on light bg) */}
+          <div className="pgt-footer-brand">
+            <Link href="/" className="pgt-footer-logo-link">
+              <img
+                src="/precious-logo.png"
+                alt="Precious General Trading FZC"
+                className="pgt-footer-logo"
+              />
+            </Link>
+            <p className="pgt-footer-summary">
+              Connecting businesses, suppliers, and global markets through
+              structured trade execution, graded recovery materials, and
+              reliable sourcing solutions.
+            </p>
+            <div className="pgt-footer-palette-bar" aria-hidden="true">
+              <span />
+              <span />
+              <span />
+              <span />
+            </div>
+          </div>
 
-        <div>
-          <h3 className="pgt-footer-h3">Portfolio &amp; Operations</h3>
-          <ul className="pgt-footer-list">
-            {CATEGORIES.map((c) => (
-              <li key={c.id}>
-                <PageLink page="offering-detail" offeringId={c.id}>
-                  {c.name}
-                </PageLink>
+          {/* Navigation Columns */}
+          <div className="pgt-footer-links-wrap">
+            <div>
+              <h3 className="pgt-footer-heading">Company</h3>
+              <ul className="pgt-footer-list">
+                <li>
+                  <Link href="/">Home</Link>
+                </li>
+                <li>
+                  <Link href="/about">About Us</Link>
+                </li>
+                <li>
+                  <Link href="/categories">Trading Categories</Link>
+                </li>
+                <li>
+                  <Link href="/contact">Contact</Link>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="pgt-footer-heading">Operations</h3>
+              <ul className="pgt-footer-list">
+                <li>
+                  <Link href="/capabilities">Capabilities</Link>
+                </li>
+                <li>
+                  <Link href="/industries">Industries Served</Link>
+                </li>
+                <li>
+                  <Link href="/markets">Markets &amp; Logistics</Link>
+                </li>
+                <li>
+                  <Link href="/quote">Request a Quote</Link>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Bento Contact Card */}
+          <div className="pgt-footer-contact-card">
+            <h3 className="pgt-footer-heading">Office &amp; Trade Desk</h3>
+            <ul className="pgt-footer-contact-list">
+              <li>
+                <MapPin size={16} className="pgt-footer-icon" />
+                <span>Ajman Free Zone, Ajman, United Arab Emirates</span>
               </li>
-            ))}
-            <li
-              style={{
-                borderTop: "1px solid rgba(255,255,255,0.1)",
-                paddingTop: "0.4rem",
-              }}
-            >
-              <PageLink page="capabilities">Capabilities</PageLink>
-            </li>
-            <li>
-              <PageLink page="industries">Industries Served</PageLink>
-            </li>
-            <li>
-              <PageLink page="markets">Markets &amp; Logistics</PageLink>
-            </li>
-          </ul>
-        </div>
-
-        <div>
-          <h3 className="pgt-footer-h3">Contact Information</h3>
-          <ul className="pgt-footer-list">
-            <li className="pgt-footer-contact-item">
-              <MapPin
-                size={16}
-                color="#279B45"
-                style={{ flexShrink: 0, marginTop: 2 }}
-              />
-              <span className="pgt-mono">
-                Ajman Free Zone - Ajman - United Arab Emirates
-              </span>
-            </li>
-            <li className="pgt-footer-contact-item">
-              <Mail
-                size={16}
-                color="#1670AB"
-                style={{ flexShrink: 0, marginTop: 2 }}
-              />
-              <span className="pgt-mono">[Approved Company Email]</span>
-            </li>
-            <li className="pgt-footer-contact-item">
-              <Phone
-                size={16}
-                color="#279B45"
-                style={{ flexShrink: 0, marginTop: 2 }}
-              />
-              <span className="pgt-mono">[Approved Phone Number]</span>
-            </li>
-            <li className="pgt-footer-contact-item">
-              <Clock
-                size={16}
-                color="#1670AB"
-                style={{ flexShrink: 0, marginTop: 2 }}
-              />
-              <span className="pgt-mono">[Approved Working Hours]</span>
-            </li>
-          </ul>
+              <li>
+                <Mail size={16} className="pgt-footer-icon" />
+                <span>[Approved Company Email]</span>
+              </li>
+              <li>
+                <Phone size={16} className="pgt-footer-icon" />
+                <span>[Approved Phone Number]</span>
+              </li>
+              <li className="pgt-footer-hours-item">
+                <Clock size={16} className="pgt-footer-icon" />
+                <div className="pgt-footer-hours">
+                  <div className="pgt-footer-hours-row">
+                    <span className="pgt-footer-hours-days">Mon – Fri</span>
+                    <span className="pgt-footer-hours-time">09:00 – 17:00</span>
+                  </div>
+                  <div className="pgt-footer-hours-row">
+                    <span className="pgt-footer-hours-days">Saturday</span>
+                    <span className="pgt-footer-hours-time">09:00 – 13:00</span>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
 
-      <div className="pgt-container pgt-footer-bottom">
-        <p>
-          &copy; {new Date().getFullYear()} Precious General Trading FZC. All
-          rights reserved.
-        </p>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: "1.25rem" }}>
-          <PageLink page="privacy" style={{ color: "#94A3B8" }}>
-            Privacy &amp; Cookies Policy
-          </PageLink>
+      {/* Bottom Legal Bar */}
+      <div className="pgt-footer-bottom">
+        <div className="pgt-container pgt-footer-bottom-inner">
+          <p>© 2026 Precious General Trading FZC. All rights reserved.</p>
+          <div className="pgt-footer-legal">
+            <Link href="/privacy-policy">Privacy &amp; Cookies Policy</Link>
+          </div>
         </div>
       </div>
     </footer>
